@@ -153,6 +153,8 @@
 .chapter-page--8 { --chapter-no: 8; }
 .chapter-page--9 { --chapter-no: 9; }
 .chapter-page--10 { --chapter-no: 10; }
+.chapter-page--11 { --chapter-no: 11; }
+.chapter-page--12 { --chapter-no: 12; }
 
 /* 章内小节：寓言 / 概念 */
 .toc-head {
@@ -282,6 +284,21 @@
 .entry--50 { --accent-2: #456b1f; } /* 杈枝 · 深苔 */
 .entry--51 { --accent-2: #7b243b; } /* 急件 · 绛红 */
 .entry--52 { --accent-2: #1f6b7a; } /* 路网 · 驿青 */
+.entry--53 { --accent-2: #2b72a1; } /* 客栈 · 湖蓝 */
+.entry--54 { --accent-2: #37a12b; } /* 仓廪 · 新绿 */
+.entry--55 { --accent-2: #a12ba1; } /* 衙门 · 紫 */
+.entry--56 { --accent-2: #248924; } /* 窄巷 · 深绿 */
+.entry--57 { --accent-2: #2b4aa1; } /* 急报 · 靛蓝 */
+.entry--58 { --accent-2: #711e6b; } /* 封印 · 深梅 */
+.entry--59 { --accent-2: #2ba16e; } /* 门帖 · 青绿 */
+.entry--60 { --accent-2: #762ba1; } /* 暗门 · 深紫 */
+.entry--61 { --accent-2: #2ba1a1; } /* 台幔 · 青 */
+.entry--62 { --accent-2: #892482; } /* 茶堂 · 梅紫 */
+.entry--63 { --accent-2: #2ba146; } /* 帖牒 · 绿 */
+.entry--64 { --accent-2: #522ba1; } /* 长线 · 紫蓝 */
+.entry--65 { --accent-2: #1e714a; } /* 市廛 · 松绿 */
+.entry--66 { --accent-2: #8d3f8d; } /* 抉择 · 藕紫 */
+.entry--67 { --accent-2: #2b2ba1; } /* 账册 · 蓝紫 */
 
 @media (max-width: 760px) {
   .preface { font-size: 15px; }

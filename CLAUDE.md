@@ -7,13 +7,13 @@
 站点文件全部在 `docs/` 下，根目录只留 `README.md`、`CLAUDE.md` 与仓库配置。
 
 - `docs/index.html` —— 全书章目，只列各章
-- `docs/chapter-1.html` ～ `docs/chapter-10.html` —— 各章章目页，列出该章各节
+- `docs/chapter-1.html` ～ `docs/chapter-12.html` —— 各章章目页，列出该章各节
 - `docs/assets/book.css` —— 纸色、版心、书口、页脚等共用样式
 - `docs/assets/fable.css` —— 正文、对白、谜底的排版
 - `docs/assets/index.css` —— 章目页与章内目录的样式
 - `docs/assets/site.css` —— 右上角 GitHub 入口
 - `docs/` 下其余 `.html` 为各篇正文，各自独立，文件名即篇名
-- 全书现分十章，共五十二则：第一至八章各五节，第九、十章各六节；篇目编号（第二墨色）已用到 52，编号与章内次序不必一致，挪动次序时编号不变。
+- 全书现分十二章，共六十七则：第一至八章各五节，第九、十章各六节，第十一章八节，第十二章七节；篇目编号（第二墨色）已用到 67，编号与章内次序不必一致，挪动次序时编号不变。
 
 ## 体例与设计
 

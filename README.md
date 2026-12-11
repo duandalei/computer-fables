@@ -4,7 +4,7 @@
 
 **在线阅读：<https://duandalei.github.io/computer-fables/>**
 
-全书分十章，每章之下按由浅入深的次序排列，每篇即一节。想弄懂互联网，从第一章读起；想弄懂检索与生成，从第五章读起；想弄懂数据与存储，从第六章读起；想弄懂编程与算法，从第七章读起；想弄懂大模型与智能体，从第八章读起；想弄懂编程基础与版本控制，从第九章读起；想弄懂数据结构，从第十章读起。
+全书分十二章，每章之下按由浅入深的次序排列，每篇即一节。想弄懂互联网，从第一章读起；想弄懂检索与生成，从第五章读起；想弄懂数据与存储，从第六章读起；想弄懂编程与算法，从第七章读起；想弄懂大模型与智能体，从第八章读起；想弄懂编程基础与版本控制，从第九章读起；想弄懂数据结构，从第十章读起；想弄懂操作系统与安全，从第十一章读起；想弄懂前后端与分布式，从第十二章读起。
 
 ## [第一章 · 互联网基础](https://duandalei.github.io/computer-fables/chapter-1.html)
 
@@ -107,3 +107,28 @@
 | [分叉族谱](https://duandalei.github.io/computer-fables/分叉族谱.html) | 二叉树与二叉搜索树 |
 | [急件在上](https://duandalei.github.io/computer-fables/急件在上.html) | 堆与优先队列 |
 | [路网成图](https://duandalei.github.io/computer-fables/路网成图.html) | 图的表示与遍历 |
+
+## [第十一章 · 操作系统与安全](https://duandalei.github.io/computer-fables/chapter-11.html)
+
+| 寓言 | 概念 |
+|---|---|
+| [借地安身](https://duandalei.github.io/computer-fables/借地安身.html) | 虚拟内存 |
+| [仓廪分格](https://duandalei.github.io/computer-fables/仓廪分格.html) | 文件系统 |
+| [轮班当值](https://duandalei.github.io/computer-fables/轮班当值.html) | 进程调度 |
+| [互锁僵局](https://duandalei.github.io/computer-fables/互锁僵局.html) | 死锁 |
+| [传话入衙](https://duandalei.github.io/computer-fables/传话入衙.html) | 系统调用与中断 |
+| [封印验真](https://duandalei.github.io/computer-fables/封印验真.html) | 哈希、加密与数字签名 |
+| [验明正身](https://duandalei.github.io/computer-fables/验明正身.html) | 认证与授权 |
+| [暗门入室](https://duandalei.github.io/computer-fables/暗门入室.html) | Web 安全：XSS、CSRF 与 SQL 注入 |
+
+## [第十二章 · 前后端与分布式](https://duandalei.github.io/computer-fables/chapter-12.html)
+
+| 寓言 | 概念 |
+|---|---|
+| [搭台成景](https://duandalei.github.io/computer-fables/搭台成景.html) | 浏览器渲染 |
+| [一人多事](https://duandalei.github.io/computer-fables/一人多事.html) | JavaScript 事件循环 |
+| [留帖认客](https://duandalei.github.io/computer-fables/留帖认客.html) | Cookie 与会话 |
+| [长线传话](https://duandalei.github.io/computer-fables/长线传话.html) | WebSocket 与实时通信 |
+| [分铺经营](https://duandalei.github.io/computer-fables/分铺经营.html) | 微服务与 API 网关 |
+| [两难取舍](https://duandalei.github.io/computer-fables/两难取舍.html) | CAP 定理与最终一致性 |
+| [防重记账](https://duandalei.github.io/computer-fables/防重记账.html) | 幂等与分布式锁 |

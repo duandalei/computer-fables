@@ -88,6 +88,21 @@ body {
 .fable-50 { --accent-2: #456b1f; } /* 杈枝 · 深苔 */
 .fable-51 { --accent-2: #7b243b; } /* 急件 · 绛红 */
 .fable-52 { --accent-2: #1f6b7a; } /* 路网 · 驿青 */
+.fable-53 { --accent-2: #2b72a1; } /* 客栈 · 湖蓝 */
+.fable-54 { --accent-2: #37a12b; } /* 仓廪 · 新绿 */
+.fable-55 { --accent-2: #a12ba1; } /* 衙门 · 紫 */
+.fable-56 { --accent-2: #248924; } /* 窄巷 · 深绿 */
+.fable-57 { --accent-2: #2b4aa1; } /* 急报 · 靛蓝 */
+.fable-58 { --accent-2: #711e6b; } /* 封印 · 深梅 */
+.fable-59 { --accent-2: #2ba16e; } /* 门帖 · 青绿 */
+.fable-60 { --accent-2: #762ba1; } /* 暗门 · 深紫 */
+.fable-61 { --accent-2: #2ba1a1; } /* 台幔 · 青 */
+.fable-62 { --accent-2: #892482; } /* 茶堂 · 梅紫 */
+.fable-63 { --accent-2: #2ba146; } /* 帖牒 · 绿 */
+.fable-64 { --accent-2: #522ba1; } /* 长线 · 紫蓝 */
+.fable-65 { --accent-2: #1e714a; } /* 市廛 · 松绿 */
+.fable-66 { --accent-2: #8d3f8d; } /* 抉择 · 藕紫 */
+.fable-67 { --accent-2: #2b2ba1; } /* 账册 · 蓝紫 */
 
 /* 单一版心：题头、故事、谜底、页脚共用一条左缘 */
 .page {
