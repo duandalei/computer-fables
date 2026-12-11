@@ -54,6 +54,13 @@ body {
 .fable-16 { --accent-2: #4f5b32; } /* 路簿 · 苍绿 */
 .fable-17 { --accent-2: #6b4a35; } /* 库房 · 栗 */
 .fable-18 { --accent-2: #7d3f45; } /* 案牍 · 绛 */
+.fable-19 { --accent-2: #5a6e35;} /* 柜台 · 橄榄绿 */
+.fable-20 { --accent-2: #9a5b33;} /* 排号 · 陶土 */
+.fable-21 { --accent-2: #2e5e6e;} /* 分客 · 湖青 */
+.fable-22 { --accent-2: #7c5a2e;} /* 田契 · 麦褐 */
+.fable-23 { --accent-2: #404a6b;} /* 夜山 · 群青黛 */
+.fable-24 { --accent-2: #6e3b5e;} /* 藤蔓 · 葡萄紫 */
+.fable-25 { --accent-2: #684a2f;} /* 卷宗 · 旧纸褐 */
 
 /* 单一版心：题头、故事、谜底、页脚共用一条左缘 */
 .page {

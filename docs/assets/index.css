@@ -243,6 +243,13 @@
 .entry--16 { --accent-2: #4f5b32; }
 .entry--17 { --accent-2: #6b4a35; }
 .entry--18 { --accent-2: #7d3f45; }
+.entry--19 { --accent-2: #5a6e35;}
+.entry--20 { --accent-2: #9a5b33;}
+.entry--21 { --accent-2: #2e5e6e;}
+.entry--22 { --accent-2: #7c5a2e;}
+.entry--23 { --accent-2: #404a6b;}
+.entry--24 { --accent-2: #6e3b5e;}
+.entry--25 { --accent-2: #684a2f;}
 
 @media (max-width: 760px) {
   .preface { font-size: 15px; }

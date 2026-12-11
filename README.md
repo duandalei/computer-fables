@@ -31,12 +31,18 @@
 | 寓言 | 概念 |
 |---|---|
 | [分场同灶](https://duandalei.github.io/computer-fables/分场同灶.html) | 进程与线程 |
+| [柜台留样](https://duandalei.github.io/computer-fables/柜台留样.html) | 缓存 |
+| [排号等叫](https://duandalei.github.io/computer-fables/排号等叫.html) | 队列与异步 |
+| [分客到桌](https://duandalei.github.io/computer-fables/分客到桌.html) | 负载均衡 |
 | [随班戏楼](https://duandalei.github.io/computer-fables/随班戏楼.html) | Docker 与容器化 |
 
 ## [第四章 · 机器学习](https://duandalei.github.io/computer-fables/chapter-4.html)
 
 | 寓言 | 概念 |
 |---|---|
+| [三分田契](https://duandalei.github.io/computer-fables/三分田契.html) | 训练集、验证集与测试集 |
+| [摸黑下山](https://duandalei.github.io/computer-fables/摸黑下山.html) | 梯度下降 |
+| [顺藤算账](https://duandalei.github.io/computer-fables/顺藤算账.html) | 反向传播 |
 | [记住每一场雨的人](https://duandalei.github.io/computer-fables/记住每一场雨的人.html) | 过拟合 |
 | [按牌分银](https://duandalei.github.io/computer-fables/按牌分银.html) | Transformer 中的注意力机制 |
 
@@ -48,3 +54,4 @@
 | [问邻](https://duandalei.github.io/computer-fables/问邻.html) | 向量索引 |
 | [一库三役](https://duandalei.github.io/computer-fables/一库三役.html) | 向量数据库与索引引擎 |
 | [先查后答](https://duandalei.github.io/computer-fables/先查后答.html) | 检索增强生成 |
+| [案上摊卷](https://duandalei.github.io/computer-fables/案上摊卷.html) | 上下文窗口与提示 |

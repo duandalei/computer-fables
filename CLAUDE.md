@@ -7,17 +7,18 @@
 站点文件全部在 `docs/` 下，根目录只留 `README.md`、`CLAUDE.md` 与仓库配置。
 
 - `docs/index.html` —— 全书章目，只列各章
-- `docs/chapter-1.html` ～ `docs/chapter-4.html` —— 各章章目页，列出该章各节
+- `docs/chapter-1.html` ～ `docs/chapter-5.html` —— 各章章目页，列出该章各节
 - `docs/assets/book.css` —— 纸色、版心、书口、页脚等共用样式
 - `docs/assets/fable.css` —— 正文、对白、谜底的排版
 - `docs/assets/index.css` —— 章目页与章内目录的样式
 - `docs/assets/site.css` —— 右上角 GitHub 入口
 - `docs/` 下其余 `.html` 为各篇正文，各自独立，文件名即篇名
+- 全书现分五章，共二十五则：第一至五章各五节；篇目编号（第二墨色）已用到 25，编号与章内次序不必一致，挪动次序时编号不变。
 
 ## 体例与设计
 
 - 排版取意于刻本：纸色、朱印、双线；谜底换一张稍深的纸。
-- 每篇有自己的印章字（题头上方）与第二墨色；颜色分别定义在 `docs/assets/book.css` 的 `.fable-N` 与 `docs/assets/index.css` 的 `.entry-N`。
+- 每篇有自己的印章字（题头上方）与第二墨色；颜色分别定义在 `docs/assets/book.css` 的 `.fable-N` 与 `docs/assets/index.css` 的 `.entry--N`。
 - 单一版心：题头、故事、谜底、页脚共用同一条左缘。
 - 不做页边批注；编号只出现在目录页，正文不编号。
 - 辅助文字以可读为先：页脚、章注、说明行不小于 14px；只有编号与英文小标签可略小。
@@ -38,7 +39,7 @@
 ## 新增一篇
 
 1. 以现有篇目为骨架，在 `docs/` 下新建 `<篇名>.html`，`<body>` 上写 `class="fable fable-N"`。
-2. 在 `docs/assets/book.css` 与 `docs/assets/index.css` 各加一条 `fable-N` / `entry-N`，给出本篇的第二墨色。
+2. 在 `docs/assets/book.css` 与 `docs/assets/index.css` 各加一条 `fable-N` / `entry--N`，给出本篇的第二墨色。
 3. 按〈章节归属与次序〉，在对应章目页的目录里登记篇名、副标题与概念；若新立一章，再新建章目页（`<body>` 写 `chapter-page--N`，并在 `docs/assets/index.css` 补上 `--chapter-no: N`），在 `docs/index.html` 补上该章。同步更新首页、章目页与页脚的篇数说明。
 4. 在 `README.md` 的篇目表中补一行，链接指向 GitHub Pages 的在线阅读地址。
 5. 校验内链，提交并推送。
