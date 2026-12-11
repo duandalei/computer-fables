@@ -103,6 +103,9 @@ body {
 .fable-65 { --accent-2: #1e714a; } /* 市廛 · 松绿 */
 .fable-66 { --accent-2: #8d3f8d; } /* 抉择 · 藕紫 */
 .fable-67 { --accent-2: #2b2ba1; } /* 账册 · 蓝紫 */
+.fable-68 { --accent-2: #4b87a6; } /* 画纹 · 天青 */
+.fable-69 { --accent-2: #a6784b; } /* 驯兽 · 驼褐 */
+.fable-70 { --accent-2: #a6a64b; } /* 榜单 · 橄榄黄 */
 
 /* 单一版心：题头、故事、谜底、页脚共用一条左缘 */
 .page {

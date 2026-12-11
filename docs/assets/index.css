@@ -299,6 +299,9 @@
 .entry--65 { --accent-2: #1e714a; } /* 市廛 · 松绿 */
 .entry--66 { --accent-2: #8d3f8d; } /* 抉择 · 藕紫 */
 .entry--67 { --accent-2: #2b2ba1; } /* 账册 · 蓝紫 */
+.entry--68 { --accent-2: #4b87a6; } /* 画纹 · 天青 */
+.entry--69 { --accent-2: #a6784b; } /* 驯兽 · 驼褐 */
+.entry--70 { --accent-2: #a6a64b; } /* 榜单 · 橄榄黄 */
 
 @media (max-width: 760px) {
   .preface { font-size: 15px; }
