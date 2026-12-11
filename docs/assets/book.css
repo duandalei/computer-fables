@@ -76,6 +76,18 @@ body {
 .fable-38 { --accent-2: #51244a; } /* 差遣 · 深梅 */
 .fable-39 { --accent-2: #6b8c2f; } /* 排程 · 芽绿 */
 .fable-40 { --accent-2: #8c8435; } /* 梦境 · 芥黄 */
+.fable-41 { --accent-2: #1f326b; } /* 译稿 · 藏青 */
+.fable-42 { --accent-2: #288a8a; } /* 名帖 · 水青 */
+.fable-43 { --accent-2: #6b361f; } /* 作坊 · 陶褐 */
+.fable-44 { --accent-2: #4f1f6b; } /* 家族 · 茄紫 */
+.fable-45 { --accent-2: #6b5e1f; } /* 史册 · 苔金 */
+.fable-46 { --accent-2: #498a28; } /* 枝叶 · 新绿 */
+.fable-47 { --accent-2: #a85b1e; } /* 货架 · 铜橙 */
+.fable-48 { --accent-2: #8a2858; } /* 摞纸 · 梅红 */
+.fable-49 { --accent-2: #8f8f22; } /* 抽屉 · 橄榄黄 */
+.fable-50 { --accent-2: #456b1f; } /* 杈枝 · 深苔 */
+.fable-51 { --accent-2: #7b243b; } /* 急件 · 绛红 */
+.fable-52 { --accent-2: #1f6b7a; } /* 路网 · 驿青 */
 
 /* 单一版心：题头、故事、谜底、页脚共用一条左缘 */
 .page {

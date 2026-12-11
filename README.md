@@ -4,7 +4,7 @@
 
 **在线阅读：<https://duandalei.github.io/computer-fables/>**
 
-全书分八章，每章之下按由浅入深的次序排列，每篇即一节。想弄懂互联网，从第一章读起；想弄懂检索与生成，从第五章读起；想弄懂数据与存储，从第六章读起；想弄懂编程与算法，从第七章读起；想弄懂大模型与智能体，从第八章读起。
+全书分十章，每章之下按由浅入深的次序排列，每篇即一节。想弄懂互联网，从第一章读起；想弄懂检索与生成，从第五章读起；想弄懂数据与存储，从第六章读起；想弄懂编程与算法，从第七章读起；想弄懂大模型与智能体，从第八章读起；想弄懂编程基础与版本控制，从第九章读起；想弄懂数据结构，从第十章读起。
 
 ## [第一章 · 互联网基础](https://duandalei.github.io/computer-fables/chapter-1.html)
 
@@ -85,3 +85,25 @@
 | [差人办事](https://duandalei.github.io/computer-fables/差人办事.html) | 工具调用 |
 | [排程办事](https://duandalei.github.io/computer-fables/排程办事.html) | 智能体规划 |
 | [编梦答话](https://duandalei.github.io/computer-fables/编梦答话.html) | 幻觉 |
+
+## [第九章 · 编程基础与版本控制](https://duandalei.github.io/computer-fables/chapter-9.html)
+
+| 寓言 | 概念 |
+|---|---|
+| [译稿成机](https://duandalei.github.io/computer-fables/译稿成机.html) | 编译与解释 |
+| [名帖分格](https://duandalei.github.io/computer-fables/名帖分格.html) | 变量、作用域与生命周期 |
+| [分工成坊](https://duandalei.github.io/computer-fables/分工成坊.html) | 函数与模块 |
+| [家族谱系](https://duandalei.github.io/computer-fables/家族谱系.html) | 面向对象：类、对象与继承 |
+| [逐日留痕](https://duandalei.github.io/computer-fables/逐日留痕.html) | Git 版本控制 |
+| [分枝合流](https://duandalei.github.io/computer-fables/分枝合流.html) | Git 分支与合并 |
+
+## [第十章 · 数据结构](https://duandalei.github.io/computer-fables/chapter-10.html)
+
+| 寓言 | 概念 |
+|---|---|
+| [连环货架](https://duandalei.github.io/computer-fables/连环货架.html) | 数组与链表 |
+| [先到先走](https://duandalei.github.io/computer-fables/先到先走.html) | 栈与队列 |
+| [按名取物](https://duandalei.github.io/computer-fables/按名取物.html) | 哈希表 |
+| [分叉族谱](https://duandalei.github.io/computer-fables/分叉族谱.html) | 二叉树与二叉搜索树 |
+| [急件在上](https://duandalei.github.io/computer-fables/急件在上.html) | 堆与优先队列 |
+| [路网成图](https://duandalei.github.io/computer-fables/路网成图.html) | 图的表示与遍历 |

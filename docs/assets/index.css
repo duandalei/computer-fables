@@ -151,6 +151,8 @@
 .chapter-page--6 { --chapter-no: 6; }
 .chapter-page--7 { --chapter-no: 7; }
 .chapter-page--8 { --chapter-no: 8; }
+.chapter-page--9 { --chapter-no: 9; }
+.chapter-page--10 { --chapter-no: 10; }
 
 /* 章内小节：寓言 / 概念 */
 .toc-head {
@@ -268,6 +270,18 @@
 .entry--38 { --accent-2: #51244a; } /* 差遣 · 深梅 */
 .entry--39 { --accent-2: #6b8c2f; } /* 排程 · 芽绿 */
 .entry--40 { --accent-2: #8c8435; } /* 梦境 · 芥黄 */
+.entry--41 { --accent-2: #1f326b; } /* 译稿 · 藏青 */
+.entry--42 { --accent-2: #288a8a; } /* 名帖 · 水青 */
+.entry--43 { --accent-2: #6b361f; } /* 作坊 · 陶褐 */
+.entry--44 { --accent-2: #4f1f6b; } /* 家族 · 茄紫 */
+.entry--45 { --accent-2: #6b5e1f; } /* 史册 · 苔金 */
+.entry--46 { --accent-2: #498a28; } /* 枝叶 · 新绿 */
+.entry--47 { --accent-2: #a85b1e; } /* 货架 · 铜橙 */
+.entry--48 { --accent-2: #8a2858; } /* 摞纸 · 梅红 */
+.entry--49 { --accent-2: #8f8f22; } /* 抽屉 · 橄榄黄 */
+.entry--50 { --accent-2: #456b1f; } /* 杈枝 · 深苔 */
+.entry--51 { --accent-2: #7b243b; } /* 急件 · 绛红 */
+.entry--52 { --accent-2: #1f6b7a; } /* 路网 · 驿青 */
 
 @media (max-width: 760px) {
   .preface { font-size: 15px; }
