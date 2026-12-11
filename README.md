@@ -4,7 +4,7 @@
 
 **在线阅读：<https://duandalei.github.io/computer-fables/>**
 
-全书分五章，每章之下按由浅入深的次序排列，每篇即一节。想弄懂互联网，从第一章读起；想弄懂检索与生成，从第五章读起。
+全书分八章，每章之下按由浅入深的次序排列，每篇即一节。想弄懂互联网，从第一章读起；想弄懂检索与生成，从第五章读起；想弄懂数据与存储，从第六章读起；想弄懂编程与算法，从第七章读起；想弄懂大模型与智能体，从第八章读起。
 
 ## [第一章 · 互联网基础](https://duandalei.github.io/computer-fables/chapter-1.html)
 
@@ -55,3 +55,33 @@
 | [一库三役](https://duandalei.github.io/computer-fables/一库三役.html) | 向量数据库与索引引擎 |
 | [先查后答](https://duandalei.github.io/computer-fables/先查后答.html) | 检索增强生成 |
 | [案上摊卷](https://duandalei.github.io/computer-fables/案上摊卷.html) | 上下文窗口与提示 |
+
+## [第六章 · 数据与存储](https://duandalei.github.io/computer-fables/chapter-6.html)
+
+| 寓言 | 概念 |
+|---|---|
+| [索引卡柜](https://duandalei.github.io/computer-fables/索引卡柜.html) | 数据库索引 |
+| [一票三联](https://duandalei.github.io/computer-fables/一票三联.html) | 事务与 ACID |
+| [两地同账](https://duandalei.github.io/computer-fables/两地同账.html) | 复制与一致性 |
+| [驿传封包](https://duandalei.github.io/computer-fables/驿传封包.html) | 跨系统消息传递 |
+| [另抄副本](https://duandalei.github.io/computer-fables/另抄副本.html) | 备份与恢复 |
+
+## [第七章 · 编程与算法](https://duandalei.github.io/computer-fables/chapter-7.html)
+
+| 寓言 | 概念 |
+|---|---|
+| [匣中匣](https://duandalei.github.io/computer-fables/匣中匣.html) | 递归 |
+| [量步知远](https://duandalei.github.io/computer-fables/量步知远.html) | 时间复杂度与大 O 记号 |
+| [分拣快慢](https://duandalei.github.io/computer-fables/分拣快慢.html) | 排序算法 |
+| [对折寻页](https://duandalei.github.io/computer-fables/对折寻页.html) | 二分查找 |
+| [步步留筹](https://duandalei.github.io/computer-fables/步步留筹.html) | 动态规划 |
+
+## [第八章 · 大模型与智能体](https://duandalei.github.io/computer-fables/chapter-8.html)
+
+| 寓言 | 概念 |
+|---|---|
+| [读尽群书](https://duandalei.github.io/computer-fables/读尽群书.html) | 预训练 |
+| [师傅调教](https://duandalei.github.io/computer-fables/师傅调教.html) | 微调与对齐 |
+| [差人办事](https://duandalei.github.io/computer-fables/差人办事.html) | 工具调用 |
+| [排程办事](https://duandalei.github.io/computer-fables/排程办事.html) | 智能体规划 |
+| [编梦答话](https://duandalei.github.io/computer-fables/编梦答话.html) | 幻觉 |

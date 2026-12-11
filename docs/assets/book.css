@@ -61,6 +61,21 @@ body {
 .fable-23 { --accent-2: #404a6b;} /* 夜山 · 群青黛 */
 .fable-24 { --accent-2: #6e3b5e;} /* 藤蔓 · 葡萄紫 */
 .fable-25 { --accent-2: #684a2f;} /* 卷宗 · 旧纸褐 */
+.fable-26 { --accent-2: #4a7a7a; } /* 卡柜 · 青瓷 */
+.fable-27 { --accent-2: #7a4f7a; } /* 票据 · 藕紫 */
+.fable-28 { --accent-2: #667a4a; } /* 账房 · 艾绿 */
+.fable-29 { --accent-2: #2a5a2e; } /* 驿传 · 松绿 */
+.fable-30 { --accent-2: #5e2a2a; } /* 抄本 · 枣红 */
+.fable-31 { --accent-2: #8c5f4a; } /* 匣子 · 檀褐 */
+.fable-32 { --accent-2: #357a5e; } /* 脚程 · 碧青 */
+.fable-33 { --accent-2: #3a5a8c; } /* 分拣 · 钢蓝 */
+.fable-34 { --accent-2: #357035; } /* 折页 · 竹绿 */
+.fable-35 { --accent-2: #62357d; } /* 筹算 · 紫藤 */
+.fable-36 { --accent-2: #94406e; } /* 书卷 · 绛梅 */
+.fable-37 { --accent-2: #3b357d; } /* 师门 · 靛蓝 */
+.fable-38 { --accent-2: #51244a; } /* 差遣 · 深梅 */
+.fable-39 { --accent-2: #6b8c2f; } /* 排程 · 芽绿 */
+.fable-40 { --accent-2: #8c8435; } /* 梦境 · 芥黄 */
 
 /* 单一版心：题头、故事、谜底、页脚共用一条左缘 */
 .page {

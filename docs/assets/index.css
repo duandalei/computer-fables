@@ -148,6 +148,9 @@
 .chapter-page--3 { --chapter-no: 3; }
 .chapter-page--4 { --chapter-no: 4; }
 .chapter-page--5 { --chapter-no: 5; }
+.chapter-page--6 { --chapter-no: 6; }
+.chapter-page--7 { --chapter-no: 7; }
+.chapter-page--8 { --chapter-no: 8; }
 
 /* 章内小节：寓言 / 概念 */
 .toc-head {
@@ -250,6 +253,21 @@
 .entry--23 { --accent-2: #404a6b;}
 .entry--24 { --accent-2: #6e3b5e;}
 .entry--25 { --accent-2: #684a2f;}
+.entry--26 { --accent-2: #4a7a7a; } /* 卡柜 · 青瓷 */
+.entry--27 { --accent-2: #7a4f7a; } /* 票据 · 藕紫 */
+.entry--28 { --accent-2: #667a4a; } /* 账房 · 艾绿 */
+.entry--29 { --accent-2: #2a5a2e; } /* 驿传 · 松绿 */
+.entry--30 { --accent-2: #5e2a2a; } /* 抄本 · 枣红 */
+.entry--31 { --accent-2: #8c5f4a; } /* 匣子 · 檀褐 */
+.entry--32 { --accent-2: #357a5e; } /* 脚程 · 碧青 */
+.entry--33 { --accent-2: #3a5a8c; } /* 分拣 · 钢蓝 */
+.entry--34 { --accent-2: #357035; } /* 折页 · 竹绿 */
+.entry--35 { --accent-2: #62357d; } /* 筹算 · 紫藤 */
+.entry--36 { --accent-2: #94406e; } /* 书卷 · 绛梅 */
+.entry--37 { --accent-2: #3b357d; } /* 师门 · 靛蓝 */
+.entry--38 { --accent-2: #51244a; } /* 差遣 · 深梅 */
+.entry--39 { --accent-2: #6b8c2f; } /* 排程 · 芽绿 */
+.entry--40 { --accent-2: #8c8435; } /* 梦境 · 芥黄 */
 
 @media (max-width: 760px) {
   .preface { font-size: 15px; }
