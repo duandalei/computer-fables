@@ -1,109 +1,119 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>机器学习 —— 第四章 · 计算机寓言</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>机器学习 · 青溪算事</title>
+<link rel="icon" href="assets/qingxi.svg" type="image/svg+xml">
+<meta name="description" content="怎样才算学会了？布庄的阿绫、背雨的阿录和一匹爱吃糖的马，交出三种答卷。">
+<meta property="og:site_name" content="青溪算事">
+<meta property="og:title" content="机器学习 · 青溪算事">
+<meta property="og:description" content="怎样才算学会了？布庄的阿绫、背雨的阿录和一匹爱吃糖的马，交出三种答卷。">
+<meta property="og:image" content="https://duandalei.github.io/computer-fables/assets/qingxi.jpg">
 <link rel="stylesheet" href="assets/book.css">
 <link rel="stylesheet" href="assets/index.css">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/river.css">
+<script defer src="assets/river.js"></script>
 </head>
-<body class="page--chapter chapter-page--4">
-
-<a class="github-link" href="https://github.com/duandalei/computer-fables" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 上查看《计算机寓言》源码" title="GitHub 仓库">
-  <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
-  </svg>
-</a>
-
-<div class="page page--chapter">
-  <main class="main">
-    <header>
-      <div class="seal">四</div>
-      <h1>机器学习</h1>
-      <p class="subtitle">第四章 · Machine Learning</p>
-      <div class="rule" aria-hidden="true"></div>
-    </header>
-
-    <p class="chapter-intro">数据怎样三分，模型怎样摸黑下山、顺藤算账、观形识物，又怎样学得太好、验卷定等、分配注意力，最后在赏罚之间学会行事。</p>
-
-    <div class="toc-head" aria-hidden="true">
-      <span></span>
-      <span>寓言</span>
-      <span>概念</span>
-    </div>
-
-    <nav class="toc" aria-label="机器学习">
-      <a class="entry entry--22" href="三分田契.html">
-        <span class="text">
-          <span class="title">三分田契</span>
-          <span class="sub">—— 一个关于“自家地里收成好，算不算数”的故事</span>
-        </span>
-        <span class="concept">训练集、验证集与测试集</span>
-      </a>
-
-      <a class="entry entry--23" href="摸黑下山.html">
-        <span class="text">
-          <span class="title">摸黑下山</span>
-          <span class="sub">—— 一个关于“看不见路时，每一步该迈多大”的故事</span>
-        </span>
-        <span class="concept">梯度下降</span>
-      </a>
-
-      <a class="entry entry--24" href="顺藤算账.html">
-        <span class="text">
-          <span class="title">顺藤算账</span>
-          <span class="sub">—— 一个关于“货出了岔子，该怪哪一道手”的故事</span>
-        </span>
-        <span class="concept">反向传播</span>
-      </a>
-
-      <a class="entry entry--68" href="观形识物.html">
-        <span class="text">
-          <span class="title">观形识物</span>
-          <span class="sub">—— 一个关于“整幅画认不出、拆开看边角却认得出”的故事</span>
-        </span>
-        <span class="concept">卷积神经网络</span>
-      </a>
-
-      <a class="entry entry--2" href="记住每一场雨的人.html">
-        <span class="text">
-          <span class="title">记住每一场雨的人</span>
-          <span class="sub">—— 一个关于“懂得太多”的故事</span>
-        </span>
-        <span class="concept">过拟合</span>
-      </a>
-
-      <a class="entry entry--70" href="验卷定等.html">
-        <span class="text">
-          <span class="title">验卷定等</span>
-          <span class="sub">—— 一个关于“错判一个与漏判一个、到底哪个更要紧”的故事</span>
-        </span>
-        <span class="concept">评估指标与混淆矩阵</span>
-      </a>
-
-      <a class="entry entry--6" href="按牌分银.html">
-        <span class="text">
-          <span class="title">按牌分银</span>
-          <span class="sub">—— 一个关于“一条街上，谁该听谁”的故事</span>
-        </span>
-        <span class="concept">注意力机制</span>
-      </a>
-
-      <a class="entry entry--69" href="赏罚分明.html">
-        <span class="text">
-          <span class="title">赏罚分明</span>
-          <span class="sub">—— 一个关于“没人告诉它对错、只在做对时给一口糖”的故事</span>
-        </span>
-        <span class="concept">强化学习</span>
-      </a>
-    </nav>
-
-    <footer>
-      <span>第四章 · 共八节</span>
-      <a class="back" href="index.html">← 返回目录</a>
-    </footer>
-  </main>
+<body class="chapter-page--4 page--chapter">
+<a class="skip" href="#main">跳到正文</a>
+<nav class="mast" aria-label="书架">
+  <a class="brand" href="index.html"><img src="assets/qingxi.svg" alt="" width="36" height="36"><span>青溪算事</span><i lang="en">Computer Fables</i></a>
+  <a href="index.html#atlas">沿河寻人</a><a href="index.html#chapters">章目</a>
+  <a href="index.html#guide">专题</a><a href="index.html#search" class="find">查找</a>
+</nav>
+<div class="page page--chapter"><main class="main" id="main"><header>
+<span aria-label="木刻 · 茶行过秤" class="woodcut print-4" role="img"></span>
+<div class="seal">四</div>
+<h1>机器学习</h1>
+<p class="subtitle">第四章 · Machine Learning</p>
+<div aria-hidden="true" class="rule"></div>
+</header>
+<p class="chapter-intro">怎样才算学会了？布庄的阿绫、背雨的阿录和一匹爱吃糖的马，交出三种答卷。</p>
+<div aria-hidden="true" class="toc-head">
+<span></span>
+<span>寓言</span>
+<span>概念</span>
 </div>
-</body>
-</html>
+<nav aria-label="机器学习" class="toc">
+<a class="entry entry--73" href="看布估银.html">
+<span class="text">
+<span class="title">看布估银</span>
+<span class="sub">她猜中六匹布，偏没猜中自家的。</span>
+</span>
+<span class="concept">特征、模型与参数</span>
+</a>
+<a class="entry entry--22" href="三分田契.html">
+<span class="text">
+<span class="title">三分田契</span>
+<span class="sub">他打听了一季稻子，只问出葱贵。</span>
+</span>
+<span class="concept">训练集、验证集与测试集</span>
+</a>
+<a class="entry entry--74" href="两笔错账.html">
+<span class="text">
+<span class="title">两笔错账</span>
+<span class="sub">两笔加起来一文不差，照样输了。</span>
+</span>
+<span class="concept">损失函数</span>
+</a>
+<a class="entry entry--23" href="摸黑下山.html">
+<span class="text">
+<span class="title">摸黑下山</span>
+<span class="sub">哪儿最陡就往哪儿迈，怎么还湿了鞋？</span>
+</span>
+<span class="concept">梯度下降</span>
+</a>
+<a class="entry entry--75" href="三道茶帘.html">
+<span class="text">
+<span class="title">三道茶帘</span>
+<span class="sub">一颗豆下去没动静，再添一颗呢？</span>
+</span>
+<span class="concept">神经网络与激活函数</span>
+</a>
+<a class="entry entry--24" href="顺藤算账.html">
+<span class="text">
+<span class="title">顺藤算账</span>
+<span class="sub">染坏一匹布，五道工该不该同罚？</span>
+</span>
+<span class="concept">反向传播</span>
+</a>
+<a class="entry entry--68" href="观形识物.html">
+<span class="text">
+<span class="title">观形识物</span>
+<span class="sub">眼前是一头虎，还是一只猫？</span>
+</span>
+<span class="concept">卷积神经网络</span>
+</a>
+<a class="entry entry--2" href="记住每一场雨的人.html">
+<span class="text">
+<span class="title">记住每一场雨的人</span>
+<span class="sub">昨日的雨，他一场不差。明日呢？</span>
+</span>
+<span class="concept">过拟合</span>
+</a>
+<a class="entry entry--70" href="验卷定等.html">
+<span class="text">
+<span class="title">验卷定等</span>
+<span class="sub">千卷判对九百九十，谁来撑船？</span>
+</span>
+<span class="concept">评估指标与混淆矩阵</span>
+</a>
+<a class="entry entry--6" href="按牌分银.html">
+<span class="text">
+<span class="title">按牌分银</span>
+<span class="sub">要买雨衣，怎么扛回了十口缸？</span>
+</span>
+<span class="concept">注意力机制</span>
+</a>
+<a class="entry entry--69" href="赏罚分明.html">
+<span class="text">
+<span class="title">赏罚分明</span>
+<span class="sub">追风走了一条最省力的路。</span>
+</span>
+<span class="concept">强化学习</span>
+</a>
+</nav>
+</main></div><footer class="imprint"><a href="index.html">青溪算事<span>——写给所有人的计算机寓言</span></a><a href="#main">回到页首 ↑</a><a href="https://github.com/duandalei/computer-fables">GitHub ↗</a></footer>
+</body></html>

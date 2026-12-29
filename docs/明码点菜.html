@@ -1,126 +1,82 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>明码点菜 —— 一则寓言</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>明码点菜 · 青溪算事</title>
+<link rel="icon" href="assets/qingxi.svg" type="image/svg+xml">
+<meta name="description" content="一桌人守着三张菜簿喝茶。">
+<meta property="og:site_name" content="青溪算事">
+<meta property="og:title" content="明码点菜 · 青溪算事">
+<meta property="og:description" content="一桌人守着三张菜簿喝茶。">
+<meta property="og:image" content="https://duandalei.github.io/computer-fables/assets/qingxi.jpg">
 <link rel="stylesheet" href="assets/book.css">
 <link rel="stylesheet" href="assets/fable.css">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/river.css">
+<script defer src="assets/river.js"></script>
 </head>
 <body class="fable fable-5">
-
-<a class="github-link" href="https://github.com/duandalei/computer-fables" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 上查看《计算机寓言》源码" title="GitHub 仓库">
-  <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
-  </svg>
-</a>
-
+<a class="skip" href="#main">跳到正文</a>
+<nav class="mast" aria-label="书架">
+  <a class="brand" href="index.html"><img src="assets/qingxi.svg" alt="" width="36" height="36"><span>青溪算事</span><i lang="en">Computer Fables</i></a>
+  <a href="index.html#atlas">沿河寻人</a><a href="index.html#chapters">章目</a>
+  <a href="index.html#guide">专题</a><a href="index.html#search" class="find">查找</a>
+</nav>
 <div class="page">
-
-  <main class="main">
-
-  <header>
-    <div class="seal">锁</div>
-    <h1>明码点菜</h1>
-    <p class="subtitle">—— 一个关于“菜条人人都看得见”的故事</p>
-    <div class="rule" aria-hidden="true"></div>
-  </header>
-
-  <section class="story">
-    <p>临江楼是府城里最大的酒楼。楼上楼下三十张桌，跑堂的伙计二十个，菜做得平常，生意却极好——因为它有一套极省事的点菜规矩。</p>
-
-    <p>客人进门，在柜上取一张菜条，照格式写：头一行写要什么，中间几行写几碗饭、几时上、要不要辣，末一行署名。写完搁在桌角的木托盘里。跑堂的看也不看人，只取菜条，冲后厨喊一声；后厨有菜，就在条子背面画个圈，没有便画个叉，忙不过来就写“候一候”。跑堂把条子送回桌上，客人照记号等菜。一顿饭吃完，条子收走，跑堂便再也不记得这位客人是谁——下一顿来，重新写。</p>
-
-    <p>这套规矩好在快。跑堂不必寒暄，不必记人，一张条子进来，一个记号出去，一天能翻三百桌。府城里的酒楼都学着这么办。</p>
-
-    <p>坏也坏在这张条子，是明写的。</p>
-
-    <div class="chapter-mark" aria-hidden="true"></div>
-
-    <p>对门有家黑店，专门在大堂里做手脚。客人写“清蒸鲥鱼”，跑堂转身的工夫，条子被人抽走，换上一张“臭鳜鱼”；客人写“二两银子的席面”，半路被添了一笔，成了“二十两”。更狠的是，有人在门口摆了张桌子，穿一身和临江楼一模一样的短褂，见人就伸手接菜条，接了便跑——客人还当他是跑堂，等到日头偏西，菜也没来。</p>
-
-    <p>掌柜的报了官。官差来了，看看大堂，摇头：条子摆在托盘里，谁都能伸手；跑堂只认条子，不认人。这案子，没法查。</p>
-
-    <p>掌柜的先试过别的法子：把菜条的字写小，把菜名换成暗语，在托盘上盖一块布。黑店的人跟着学，不出三日，暗语也会了，布也掀了。掌柜的这才明白：菜条从客人的手到后厨，要过好几道手；只要它还是明着从大堂上过，换什么写法都没用。</p>
-
-    <div class="chapter-mark" aria-hidden="true"></div>
-
-    <p>掌柜的又在柜台后坐了三天。这回他想明白了两件事：菜条本身的规矩没有错——一张条子写清要什么、几时上、送到哪一桌，跑堂不必认人，后厨不必记客，一天翻三百桌，全靠这套格式；错的是这张条子明着从大堂上过。</p>
-
-    <p>可要封住它，不是改菜条的写法。写成暗语，黑店三天就学会；把字写小，换张布盖上，也不过是遮眼。菜条的格式得原样留着，另做一只匣子，把整张条子封进去。</p>
-
-    <p>掌柜的便请了一位做匣子的老师傅。临江楼的菜条还是那张菜条，只是递法要变了——匣子的事，另有一则故事。</p>
-
-    <div class="chapter-mark" aria-hidden="true"></div>
+<main class="main" id="main">
+<span id="route1" class="marker"></span>
+<div class="byline"><a href="chapter-2.html">第二章　Web 与应用</a><button class="type" hidden aria-pressed="false">大字阅读</button></div>
+<header>
+  <div class="seal">锁</div><h1>明码点菜</h1>
+  <p class="subtitle">一桌人守着三张菜簿喝茶。</p><div class="rule" aria-hidden="true"></div>
+</header>
+  <section class="story" aria-label="故事">
+    <p>临江楼撤了八张桌，给修桥的木匠管饭。头一天，后厨收了张条子，上书“照昨儿来”。</p>
+    <p>厨子捏着纸追出半条街。昨儿掌勺的回乡吃喜酒去了。</p>
+    <p>阿顺帮忙划了几栏。头一栏写是看菜簿还是添一份饭，第二栏写找哪个灶口，旁边留地方注桌号、忌口，底下才写菜。</p>
+    <p>厨子也留了几枚戳。办妥、找不着、灶坏了。</p>
+    <p>次日鲁师傅递进一张看菜簿的条子，出来一张菜簿。他高兴得很，连递三次，得了三张。</p>
+    <p>到晌午，满桌的人守着三张菜簿喝茶。</p>
+    <p>“师傅，”徒弟细声问，“您哪一回写了要饭？”</p>
   </section>
-  </main>
-
-  <section class="reveal">
-    <div class="inner">
-      <div class="reveal-head">
-        <span class="stamp">谜底</span>
-        <h2>HTTP</h2>
-        <span class="en">HyperText Transfer Protocol</span>
-      </div>
-
-      <div class="reveal-body">
-        <div class="reveal-intro">
-          <p>这个故事讲的是 HTTP（HyperText Transfer Protocol，超文本传输协议）：万维网上客户端与服务器一问一答的格式。它规定了请求怎么开头、头部怎么写、状态码怎么回、正文装什么；它不规定正文里的 HTML、JSON、图片长什么样。故事里的菜条，就是 HTTP 报文：头一行写要什么（方法 + 路径），中间几行写要求（头部），末一行署名（凭据）；跑堂画的圈、叉、“候一候”，就是状态码。</p>
-          <p>HTTP 本身不负责保密、完整性和身份认证：菜条明着从大堂上过，谁都能看、能改、能冒充。要解决这三件事，得在 HTTP 外面套一层 TLS，也就是 HTTPS；那是《<a href="封匣.html">封匣</a>》的事。这一篇只讲菜条的写法与递法。</p>
+  <section class="ponder"><h2>想一想</h2><p>看三回菜单和下三回单，差在哪儿？</p></section>
+  <details class="unfold">
+    <summary><span>揭开谜底</span><span>收起谜底</span></summary>
+    <section class="reveal">
+      <div class="inner">
+        <div class="reveal-head"><span class="stamp">谜底</span><h2>HTTP</h2><span class="en">HyperText Transfer Protocol</span></div>
+        <div class="reveal-body">
+          <div class="reveal-intro"><p>HTTP 请求说明要对哪个资源做什么，响应带回状态和内容。GET 通常只读取，POST 常用来提交处理。重复提交订单可能产生多笔订单。</p></div>
+          <div class="mapping">
+        <div class="row"><div class="k">看或添</div><div class="v">请求方法</div></div>
+        <div class="row"><div class="k">灶口和条子</div><div class="v">目标与请求内容</div></div>
+        <div class="row"><div class="k">回戳</div><div class="v">响应状态码</div></div>
+          </div>
         </div>
-
-        <div class="mapping">
-        <div class="row"><div class="k">菜条头一行写要什么，中间几行写要求，末一行署名</div><div class="v">HTTP 报文结构：请求行（方法 + 路径 + 版本）、头部、正文</div></div>
-        <div class="row"><div class="k">头一行写“要什么”</div><div class="v">方法：GET 取、POST 交、PUT/PATCH 改、DELETE 删、HEAD/OPTIONS 探</div></div>
-        <div class="row"><div class="k">中间几行写“几时上、要不要辣”</div><div class="v">头部字段：Accept、Content-Type、Authorization、Cookie、User-Agent 等</div></div>
-        <div class="row"><div class="k">末一行署名</div><div class="v">身份凭据：Cookie、Authorization；HTTP 只负责携带，不负责验证</div></div>
-        <div class="row"><div class="k">跑堂画圈、画叉，忙不过来写“候一候”</div><div class="v">状态码：2xx 成功、3xx 重定向、4xx 客户端问题、5xx 服务端问题</div></div>
-        <div class="row"><div class="k">跑堂不认人、不记事，下一顿重新写</div><div class="v">HTTP 无状态（stateless）：每个请求彼此独立，服务器不保存上一回的上下文</div></div>
-        <div class="row"><div class="k">熟客的牌子，跑堂才记得他上一回点了什么</div><div class="v">Cookie 与 Session：在无状态协议上补一层记忆；也可用令牌自证</div></div>
-        <div class="row"><div class="k">菜条格式全城一样，哪家酒楼都看得懂</div><div class="v">统一的报文格式与语义：不同客户端、服务器、代理可以互操作</div></div>
-        <div class="row"><div class="k">菜条收走，跑堂不再记得这位客人</div><div class="v">请求结束即释放上下文；状态要么带回客户端，要么存到数据库</div></div>
-        <div class="row"><div class="k">桌角的木托盘</div><div class="v">代理（Proxy）与缓存：可以转发、可以缓存，也可以作恶</div></div>
-        <div class="row"><div class="k">托盘把常点的菜先备好</div><div class="v">缓存：Cache-Control、ETag / If-None-Match、304 Not Modified</div></div>
-        <div class="row"><div class="k">菜条明写，大堂里谁都能看</div><div class="v">HTTP 明文传输：路径、头部、Cookie、正文都可能被中间人读取</div></div>
-        <div class="row"><div class="k">半路把鲥鱼换成臭鳜鱼，二两改成二十两</div><div class="v">HTTP 不提供完整性保护：中间人可以篡改请求或响应</div></div>
-        <div class="row"><div class="k">穿短褂冒充跑堂，在门口接菜条</div><div class="v">HTTP 不验证对方身份：客户端无法确认对面真是目标服务器</div></div>
-        <div class="row"><div class="k">换小字、换暗语、在托盘上盖布</div><div class="v">编码与混淆不是加密：改写法挡不住能读的人，也挡不住篡改</div></div>
-        <div class="row"><div class="k">一天翻三百桌</div><div class="v">无状态带来的易扩展：任一服务器都能接住下一个请求</div></div>
-        <div class="row"><div class="k">后厨忙不过来写“候一候”</div><div class="v">限流与重试：429 Too Many Requests、503 Service Unavailable + Retry-After</div></div>
-        <div class="row"><div class="k">菜条格式改版，新旧条子并存</div><div class="v">HTTP 版本与内容协商：HTTP/1.1、HTTP/2、HTTP/3；Accept 与 Content-Type</div></div>
-        <div class="row"><div class="k">菜条照旧，封匣另请师傅</div><div class="v">HTTP 与 TLS 分层：应用协议不变，安全层外挂；HTTPS = HTTP over TLS</div></div>
-        <div class="row"><div class="k">跑堂只认条子不认人</div><div class="v">无状态与统一接口的代价：默认不认证、不加密，安全要另外补</div></div>
-        </div>
-      </div>
-
-      <div class="terms">
-        <h3>报文长什么样</h3>
-        <p>一次 HTTP 对话只有两步：客户端发一个请求，服务器回一个响应。请求的开头是请求行——方法、路径、协议版本，例如 <code>GET /menu HTTP/1.1</code>；接着是头部，说明要什么格式、来自哪个站点、带了哪块熟客牌子；最后是可选的正文。响应也是三段：状态行（如 <code>HTTP/1.1 200 OK</code>）、响应头、响应正文。HTTP/1.1 的报文是文本，头部一行一个字段，空行之后是正文；HTTP/2 与 HTTP/3 改成了二进制帧，但方法、状态码、头部的语义不变。头部里常见的字段：<code>Host</code> 指定站点，<code>Accept</code> 说明能接收什么类型，<code>Content-Type</code> 说明正文是什么类型，<code>Content-Length</code> 或 <code>Transfer-Encoding: chunked</code> 说明正文有多长，<code>Cookie</code> 带凭据，<code>Cache-Control</code> 管缓存。HTTP 只管格式与语义，不规定正文里装什么——HTML、JSON、图片、视频都装得下，这就是“超文本”后来能承载整个万维网的原因。</p>
-
-        <h3>方法与状态码</h3>
-        <p>方法是动词：GET 取资源，HEAD 只要头部，POST 提交数据或触发动作，PUT 整体替换，PATCH 局部修改，DELETE 删除，OPTIONS 探能力。GET/HEAD/OPTIONS 是安全方法（不改状态），GET/HEAD/PUT/DELETE/OPTIONS 是幂等方法（重复执行效果相同）；POST 与 PATCH 一般不保证幂等。状态码是回话的固定语义：2xx 成功（200 OK、201 Created、204 No Content），3xx 重定向（301 永久、302 临时、304 未修改、307/308 保持方法），4xx 客户端问题（400 格式错、401 未认证、403 无权限、404 不存在、405 方法不允许、409 冲突、422 语义错、429 限流），5xx 服务端问题（500 内部错误、502 上游错误、503 暂时不可用、504 上游超时）。状态码要选准，客户端才能程序化地决定重试、跳转还是报错；把错误都包成 200 再在正文里写“失败”，会让缓存、监控、重试都失去依据。</p>
-
-        <h3>无状态、Cookie 与 Session</h3>
-        <p>HTTP 是无状态的：每个请求自带足够的信息，服务器不必记得上一个请求是谁发的。好处是简单、易扩展：任何一台服务器都能接住下一个请求，坏了换一台也不丢状态。麻烦是“登录”无处安放。于是有了 Cookie——服务器在响应里塞一张小纸条（<code>Set-Cookie</code>），浏览器此后每次请求自动附上；常见做法是纸条上只写一个编号，真正的登录记录仍存在服务器的 Session 里，或者把身份信息签名后放进令牌（如 JWT），让服务端不必存 Session。Cookie 的安全属性要配好：<code>HttpOnly</code> 防脚本读取，<code>Secure</code> 只走 HTTPS，<code>SameSite</code> 降低 CSRF 风险，<code>Max-Age</code>/<code>Expires</code> 控制有效期。无状态不等于“完全不存数据”：用户、订单、库存当然要存数据库；不存的是“这次对话的上下文”。把两者混为一谈，就会把 Session 塞进单机内存，最后被粘性会话和重启掉线拖住。</p>
-
-        <h3>代理、缓存与连接</h3>
-        <p>HTTP 的中间可以站很多角色：正向代理替客户端转发，反向代理替服务器接客，CDN 把内容放到离用户近的边缘，负载均衡把请求分给多台后端。缓存是 HTTP 性能的关键：<code>Cache-Control</code> 说明能缓存多久、谁能缓存，<code>ETag</code>/<code>Last-Modified</code> 让客户端下次带 <code>If-None-Match</code>/<code>If-Modified-Since</code> 来问，没变就回 304，连正文都不用传。连接方面，HTTP/1.1 默认 keep-alive，复用同一条 TCP 连接，但同一连接上的请求仍有队头阻塞；HTTP/2 在一条连接上多路复用多个流、压缩头部，但底层 TCP 丢包仍会让所有流一起等；HTTP/3 把可靠传输搬到 QUIC（跑在 UDP 上），每个流独立重传，解决了 TCP 层的队头阻塞。版本越高并不自动越快，还要看网络、服务端和缓存策略。</p>
-
-        <h3>HTTP 不负责安全</h3>
-        <p>HTTP 是明文协议：路径、查询串、头部、Cookie、正文都可能被同一网络中的中间人看见；它也不提供完整性保护，半路可以改请求或响应；它更不验证对方身份，客户端无法仅凭 HTTP 确认对面真是目标服务器。把菜条写小、换暗语、盖块布，都只是编码或混淆，不是加密。要补这三件事，得在 HTTP 与 TCP 之间加一层 TLS：HTTPS 就是 HTTP over TLS，报文格式一字不改，整段对话先加密、再认证。TLS 的握手、证书、密钥交换、吊销与边界，见《<a href="封匣.html">封匣</a>》。记住：HTTPS 保护的是“传输中”，不保护服务器内部的数据，也不保证网站是好人；钓鱼站同样可以申请合法证书。</p>
-
-        <h3>HTTP 与 REST 不是一回事</h3>
-        <p>HTTP 是协议，规定报文怎么发、方法是什么意思；REST 是一种架构风格，主张用 URI 标识资源、用统一的方法操作资源、无状态、可缓存。一个接口用了 HTTP，不等于它就是 REST；一个 REST 接口也不一定非用 HTTP。故事里的菜条是 HTTP 的报文格式；至于菜谱怎么组织、哪道菜对应哪个资源、端点该叫 <code>/dishes/7</code> 还是 <code>/getDish?id=7</code>，那是《<a href="认格不认人.html">认格不认人</a>》里的事。把协议和风格分开，才不会把“用了 GET/POST”当成“设计好了 API”。</p>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    一则写给学习者的寓言 · 完
-    <a class="back" href="chapter-2.html">← 返回本章</a>
-  </footer>
-
+        <details class="deep"><summary>深读 · 术语与原理</summary>
+          <p class="edition">以下讲义沿用初版举例，人物与情节可能不同。</p>
+          <div class="terms">
+<h3>报文长什么样</h3>
+<p>一次 HTTP 对话只有两步：客户端发一个请求，服务器回一个响应。请求的开头是请求行——方法、路径、协议版本，例如 <code>GET /menu HTTP/1.1</code>；接着是头部，说明要什么格式、来自哪个站点、带了哪块熟客牌子；最后是可选的正文。响应也是三段：状态行（如 <code>HTTP/1.1 200 OK</code>）、响应头、响应正文。HTTP/1.1 的报文是文本，头部一行一个字段，空行之后是正文；HTTP/2 与 HTTP/3 改成了二进制帧，但方法、状态码、头部的语义不变。头部里常见的字段：<code>Host</code> 指定站点，<code>Accept</code> 说明能接收什么类型，<code>Content-Type</code> 说明正文是什么类型，<code>Content-Length</code> 或 <code>Transfer-Encoding: chunked</code> 说明正文有多长，<code>Cookie</code> 带凭据，<code>Cache-Control</code> 管缓存。HTTP 只管格式与语义，不规定正文里装什么——HTML、JSON、图片、视频都装得下，这就是“超文本”后来能承载整个万维网的原因。</p>
+<h3>方法与状态码</h3>
+<p>方法是动词：GET 取资源，HEAD 只要头部，POST 提交数据或触发动作，PUT 整体替换，PATCH 局部修改，DELETE 删除，OPTIONS 探能力。GET/HEAD/OPTIONS 是安全方法（不改状态），GET/HEAD/PUT/DELETE/OPTIONS 是幂等方法（重复执行效果相同）；POST 与 PATCH 一般不保证幂等。状态码是回话的固定语义：2xx 成功（200 OK、201 Created、204 No Content），3xx 重定向（301 永久、302 临时、304 未修改、307/308 保持方法），4xx 客户端问题（400 格式错、401 未认证、403 无权限、404 不存在、405 方法不允许、409 冲突、422 语义错、429 限流），5xx 服务端问题（500 内部错误、502 上游错误、503 暂时不可用、504 上游超时）。状态码要选准，客户端才能程序化地决定重试、跳转还是报错；把错误都包成 200 再在正文里写“失败”，会让缓存、监控、重试都失去依据。</p>
+<h3>无状态、Cookie 与 Session</h3>
+<p>HTTP 是无状态的：每个请求自带足够的信息，服务器不必记得上一个请求是谁发的。好处是简单、易扩展：任何一台服务器都能接住下一个请求，坏了换一台也不丢状态。麻烦是“登录”无处安放。于是有了 Cookie——服务器在响应里塞一张小纸条（<code>Set-Cookie</code>），浏览器此后每次请求自动附上；常见做法是纸条上只写一个编号，真正的登录记录仍存在服务器的 Session 里，或者把身份信息签名后放进令牌（如 JWT），让服务端不必存 Session。Cookie 的安全属性要配好：<code>HttpOnly</code> 防脚本读取，<code>Secure</code> 只走 HTTPS，<code>SameSite</code> 降低 CSRF 风险，<code>Max-Age</code>/<code>Expires</code> 控制有效期。无状态不等于“完全不存数据”：用户、订单、库存当然要存数据库；不存的是“这次对话的上下文”。把两者混为一谈，就会把 Session 塞进单机内存，最后被粘性会话和重启掉线拖住。</p>
+<h3>代理、缓存与连接</h3>
+<p>HTTP 的中间可以站很多角色：正向代理替客户端转发，反向代理替服务器接客，CDN 把内容放到离用户近的边缘，负载均衡把请求分给多台后端。缓存是 HTTP 性能的关键：<code>Cache-Control</code> 说明能缓存多久、谁能缓存，<code>ETag</code>/<code>Last-Modified</code> 让客户端下次带 <code>If-None-Match</code>/<code>If-Modified-Since</code> 来问，没变就回 304，连正文都不用传。连接方面，HTTP/1.1 默认 keep-alive，复用同一条 TCP 连接，但同一连接上的请求仍有队头阻塞；HTTP/2 在一条连接上多路复用多个流、压缩头部，但底层 TCP 丢包仍会让所有流一起等；HTTP/3 把可靠传输搬到 QUIC（跑在 UDP 上），每个流独立重传，解决了 TCP 层的队头阻塞。版本越高并不自动越快，还要看网络、服务端和缓存策略。</p>
+<h3>HTTP 不负责安全</h3>
+<p>HTTP 是明文协议：路径、查询串、头部、Cookie、正文都可能被同一网络中的中间人看见；它也不提供完整性保护，半路可以改请求或响应；它更不验证对方身份，客户端无法仅凭 HTTP 确认对面真是目标服务器。把菜条写小、换暗语、盖块布，都只是编码或混淆，不是加密。要补这三件事，得在 HTTP 与 TCP 之间加一层 TLS：HTTPS 就是 HTTP over TLS，报文格式一字不改，整段对话先加密、再认证。TLS 的握手、证书、密钥交换、吊销与边界，见《<a href="封匣.html">封匣</a>》。记住：HTTPS 保护的是“传输中”，不保护服务器内部的数据，也不保证网站是好人；钓鱼站同样可以申请合法证书。</p>
+<h3>HTTP 与 REST 不是一回事</h3>
+<p>HTTP 是协议，规定报文怎么发、方法是什么意思；REST 是一种架构风格，主张用 URI 标识资源、用统一的方法操作资源、无状态、可缓存。一个接口用了 HTTP，不等于它就是 REST；一个 REST 接口也不一定非用 HTTP。故事里的菜条是 HTTP 的报文格式；至于菜谱怎么组织、哪道菜对应哪个资源、端点该叫 <code>/dishes/7</code> 还是 <code>/getDish?id=7</code>，那是《<a href="认格不认人.html">认格不认人</a>》里的事。把协议和风格分开，才不会把“用了 GET/POST”当成“设计好了 API”。</p>
 </div>
-</body>
-</html>
+        </details>
+      </div>
+    </section>
+  </details>
+<nav class="journey route1" aria-label="沿河选读"><a href="index.html#line1">临江楼 · 小桃　1 / 11</a><a href="封匣.html#route1">沿线读《封匣》 →</a></nav>
+<aside class="thread"><a href="index.html#line1">临江楼 · 小桃的故事</a><a href="认格不认人.html">再读《认格不认人》 →</a></aside>
+<nav aria-label="翻页" class="turn"><a href="回车之后.html"><small>上一则</small>回车之后</a><a href="封匣.html"><small>下一则</small>封匣</a></nav>
+<div class="return"><a href="chapter-2.html">← 返回本章</a><a href="index.html#chapters">全书目录</a></div>
+</main></div><footer class="imprint"><a href="index.html">青溪算事<span>——写给所有人的计算机寓言</span></a><a href="#main">回到页首 ↑</a><a href="https://github.com/duandalei/computer-fables">GitHub ↗</a></footer>
+</body></html>

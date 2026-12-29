@@ -1,5 +1,5 @@
 /* ============================================================
-   计算机寓言 · 共用书页
+   青溪算事 · 共用书页
    纸、墨、朱印：所有页面共享的版面语法
    ============================================================ */
 
@@ -8,7 +8,7 @@
   --paper-deep: #e2d3b4;
   --ink: #1a1813;
   --ink-soft: #3f3a2e;
-  --muted: #6e6553;
+  --muted: #605743;
   --vermilion: #a63328;
   --rule: rgba(26, 24, 19, 0.32);
   --line: rgba(26, 24, 19, 0.16);
@@ -231,3 +231,21 @@ footer .back:hover {
     margin-top: 8px;
   }
 }
+.fable-71 { --accent-2: #2e5157; }
+.fable-72 { --accent-2: #724433; }
+.fable-73 { --accent-2: #575933; }
+.fable-74 { --accent-2: #70405a; }
+.fable-75 { --accent-2: #824127; }
+.fable-76 { --accent-2: #45556a; }
+.fable-77 { --accent-2: #365649; }
+.fable-78 { --accent-2: #613d54; }
+.fable-79 { --accent-2: #62552d; }
+.fable-80 { --accent-2: #38565b; }
+.fable-81 { --accent-2: #335566; }
+.fable-82 { --accent-2: #774137; }
+.fable-83 { --accent-2: #493967; }
+.fable-84 { --accent-2: #53622c; }
+.fable-85 { --accent-2: #674064; }
+.fable-86 { --accent-2: #6e4924; }
+.fable-87 { --accent-2: #305947; }
+.fable-88 { --accent-2: #743f3e; }

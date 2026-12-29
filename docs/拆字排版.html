@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拆字排版 · 青溪算事</title>
+<link rel="icon" href="assets/qingxi.svg" type="image/svg+xml">
+<meta name="description" content="一个“又”字，值不值得另换版框？">
+<meta property="og:site_name" content="青溪算事">
+<meta property="og:title" content="拆字排版 · 青溪算事">
+<meta property="og:description" content="一个“又”字，值不值得另换版框？">
+<meta property="og:image" content="https://duandalei.github.io/computer-fables/assets/qingxi.jpg">
+<link rel="stylesheet" href="assets/book.css">
+<link rel="stylesheet" href="assets/fable.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/river.css">
+<script defer src="assets/river.js"></script>
+</head>
+<body class="fable fable-78">
+<a class="skip" href="#main">跳到正文</a>
+<nav class="mast" aria-label="书架">
+  <a class="brand" href="index.html"><img src="assets/qingxi.svg" alt="" width="36" height="36"><span>青溪算事</span><i lang="en">Computer Fables</i></a>
+  <a href="index.html#atlas">沿河寻人</a><a href="index.html#chapters">章目</a>
+  <a href="index.html#guide">专题</a><a href="index.html#search" class="find">查找</a>
+</nav>
+<div class="page">
+<main class="main" id="main">
+<span id="route1" class="marker"></span>
+<div class="byline"><a href="chapter-8.html">第八章　大模型与智能体</a><button class="type" hidden aria-pressed="false">大字阅读</button></div>
+<header>
+  <div class="seal">字</div><h1>拆字排版</h1>
+  <p class="subtitle">一个“又”字，值不值得另换版框？</p><div class="rule" aria-hidden="true"></div>
+</header>
+  <section class="story" aria-label="故事">
+    <p>阿砚给开桥戏排戏单，小桃送来七个字，“春风又绿江南岸”。东铺收七枚字钱，西铺只收五枚。</p>
+    <p>她怕短了自己的诗，蹲在字盘旁盯着。西铺师傅取出五块铅字。春风、又、绿、江南、岸。旧年常印诗，有些字索性成双铸了。</p>
+    <p>小桃忽然来了兴致：“把江南换作桥南。”</p>
+    <p>师傅抽走一块，添回两块，伸手又讨一文。</p>
+    <p>“明明只改了一个字！”</p>
+    <p>“您数您的诗，我数我的铅。”</p>
+    <p>版框恰能容五块。两人商量了半天，小桃提笔把那个“又”圈掉了。又看了一会儿，她从荷包摸出一文：“还是留着。桥断过一回，这个又字得有。”</p>
+  </section>
+  <section class="ponder"><h2>想一想</h2><p>多一文钱够了，原来的框还够吗？</p></section>
+  <details class="unfold">
+    <summary><span>揭开谜底</span><span>收起谜底</span></summary>
+    <section class="reveal">
+      <div class="inner">
+        <div class="reveal-head"><span class="stamp">谜底</span><h2>分词与词元</h2><span class="en">Tokenization</span></div>
+        <div class="reveal-body">
+          <div class="reveal-intro"><p>还得换框或另排。分词器按词表和规则切出词元，给每个词元编号。相同字数可以切成不同数量的词元，甚至一个字也可能拆开。</p></div>
+          <div class="mapping">
+        <div class="row"><div class="k">铅字清单</div><div class="v">词表</div></div>
+        <div class="row"><div class="k">取哪几块</div><div class="v">分词</div></div>
+        <div class="row"><div class="k">占框几格</div><div class="v">词元数量</div></div>
+          </div>
+        </div>
+        <details class="deep"><summary>深读 · 术语与原理</summary>
+          <p class="edition">以下讲义沿用初版举例，人物与情节可能不同。</p>
+          <div class="terms">
+<h3>一块有多大</h3>
+<p>词元可以是一个词、词的一部分、标点，甚至只是某个字的一部分字节。同一句话换个分词器，得到的编号和长度都可能改变。编号只是代号，不能拿编号的差来衡量词义的远近。</p>
+</div>
+        </details>
+      </div>
+    </section>
+  </details>
+<nav class="journey route1" aria-label="沿河选读"><a href="index.html#line1">临江楼 · 小桃　8 / 11</a><a href="签筒续句.html#route1">沿线读《签筒续句》 →</a></nav>
+<aside class="thread"><a href="index.html#line1">临江楼 · 小桃的故事</a><a href="签筒续句.html">再读《签筒续句》 →</a></aside>
+<nav aria-label="翻页" class="turn"><a href="步步留筹.html"><small>上一则</small>步步留筹</a><a href="读尽群书.html"><small>下一则</small>读尽群书</a></nav>
+<div class="return"><a href="chapter-8.html">← 返回本章</a><a href="index.html#chapters">全书目录</a></div>
+</main></div><footer class="imprint"><a href="index.html">青溪算事<span>——写给所有人的计算机寓言</span></a><a href="#main">回到页首 ↑</a><a href="https://github.com/duandalei/computer-fables">GitHub ↗</a></footer>
+</body></html>

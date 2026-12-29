@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>两把门闩 · 青溪算事</title>
+<link rel="icon" href="assets/qingxi.svg" type="image/svg+xml">
+<meta name="description" content="带了印票，为何只开了一道闩？">
+<meta property="og:site_name" content="青溪算事">
+<meta property="og:title" content="两把门闩 · 青溪算事">
+<meta property="og:description" content="带了印票，为何只开了一道闩？">
+<meta property="og:image" content="https://duandalei.github.io/computer-fables/assets/qingxi.jpg">
+<link rel="stylesheet" href="assets/book.css">
+<link rel="stylesheet" href="assets/fable.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/river.css">
+<script defer src="assets/river.js"></script>
+</head>
+<body class="fable fable-87">
+<a class="skip" href="#main">跳到正文</a>
+<nav class="mast" aria-label="书架">
+  <a class="brand" href="index.html"><img src="assets/qingxi.svg" alt="" width="36" height="36"><span>青溪算事</span><i lang="en">Computer Fables</i></a>
+  <a href="index.html#atlas">沿河寻人</a><a href="index.html#chapters">章目</a>
+  <a href="index.html#guide">专题</a><a href="index.html#search" class="find">查找</a>
+</nav>
+<div class="page">
+<main class="main" id="main">
+<span id="route2" class="marker"></span>
+<div class="byline"><a href="chapter-9.html">第九章　编程基础与版本控制</a><button class="type" hidden aria-pressed="false">大字阅读</button></div>
+<header>
+  <div class="seal">闩</div><h1>两把门闩</h1>
+  <p class="subtitle">带了印票，为何只开了一道闩？</p><div class="rule" aria-hidden="true"></div>
+</header>
+<details class="related"><summary>读前补一课</summary><a href="算盘不收零.html">算盘不收零<small>数据类型与类型转换</small></a></details>
+  <section class="story" aria-label="故事">
+    <p>官仓开了个领料的门，又留了个夜巡的门。阿榫带着一张印票来领木料，门丁看票就放。他才进去半步，被里面一道闩顶了回来。</p>
+    <p>“管仓人还没到，谁给你开第二道？”</p>
+    <p>入夜，巡丁亮了牌，门丁又非要他报口令不可。巡丁把他拉到灯下，看侧门那行字。</p>
+    <p>“这里写着凭牌或口令。我有腰牌，你还要我把当夜的口令喊得一街都听见么？”</p>
+    <p>次日盘仓，阿榫和管仓人一道来，票也有。门丁坐着吃面，没起身。</p>
+    <p>阿榫敲了敲两道门闩。门丁拿筷子往头顶一指。</p>
+    <p>“今日停发。”</p>
+  </section>
+  <section class="ponder"><h2>想一想</h2><p>什么情况下，明明两项都齐也要关门？</p></section>
+  <details class="unfold">
+    <summary><span>揭开谜底</span><span>收起谜底</span></summary>
+    <section class="reveal">
+      <div class="inner">
+        <div class="reveal-head"><span class="stamp">谜底</span><h2>布尔值与逻辑运算</h2><span class="en">Boolean Logic</span></div>
+        <div class="reveal-body">
+          <div class="reveal-intro"><p>先算有票且管仓人在场，再要求没有停发。布尔条件只有真和假，组合时要看清每个限制管到哪里。</p></div>
+          <div class="mapping">
+        <div class="row"><div class="k">两闩齐开</div><div class="v">与 AND</div></div>
+        <div class="row"><div class="k">两凭据有其一</div><div class="v">或 OR</div></div>
+        <div class="row"><div class="k">没有停发</div><div class="v">非 NOT</div></div>
+          </div>
+        </div>
+        <section class="experiment" data-experiment="gate" hidden>
+          <h3>换你试试</h3>
+          <p>点按改变正门的三项条件。朱红表示这件事为真。</p>
+          <div class="controls"></div>
+          <output aria-live="polite"></output>
+        </section>
+        <details class="deep"><summary>深读 · 术语与原理</summary>
+          <p class="edition">以下讲义沿用初版举例，人物与情节可能不同。</p>
+          <div class="terms">
+<h3>多一条规矩放在哪里</h3>
+<p>领盐的条件可以写成“有票 且 有人在场 且 没有停发”。若两扇门遇到封仓都得关，就先分别算好两扇门的条件，再给各自加上“且 没有封仓”。</p>
+</div>
+        </details>
+      </div>
+    </section>
+  </details>
+<nav class="journey route2" aria-label="沿河选读"><a href="index.html#line2">木作坊 · 阿榫　3 / 7</a><a href="挑灯拣豆.html#route2">沿线读《挑灯拣豆》 →</a></nav>
+<aside class="thread"><a href="index.html#line2">木作坊 · 阿榫的故事</a><a href="分工成坊.html">再读《分工成坊》 →</a></aside>
+<nav aria-label="翻页" class="turn"><a href="名帖分格.html"><small>上一则</small>名帖分格</a><a href="挑灯拣豆.html"><small>下一则</small>挑灯拣豆</a></nav>
+<div class="return"><a href="chapter-9.html">← 返回本章</a><a href="index.html#chapters">全书目录</a></div>
+</main></div><footer class="imprint"><a href="index.html">青溪算事<span>——写给所有人的计算机寓言</span></a><a href="#main">回到页首 ↑</a><a href="https://github.com/duandalei/computer-fables">GitHub ↗</a></footer>
+</body></html>

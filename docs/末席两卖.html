@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>末席两卖 · 青溪算事</title>
+<link rel="icon" href="assets/qingxi.svg" type="image/svg+xml">
+<meta name="description" content="只有一张空座，两位客人的票都是真的。">
+<meta property="og:site_name" content="青溪算事">
+<meta property="og:title" content="末席两卖 · 青溪算事">
+<meta property="og:description" content="只有一张空座，两位客人的票都是真的。">
+<meta property="og:image" content="https://duandalei.github.io/computer-fables/assets/qingxi.jpg">
+<link rel="stylesheet" href="assets/book.css">
+<link rel="stylesheet" href="assets/fable.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/river.css">
+<script defer src="assets/river.js"></script>
+</head>
+<body class="fable fable-88">
+<a class="skip" href="#main">跳到正文</a>
+<nav class="mast" aria-label="书架">
+  <a class="brand" href="index.html"><img src="assets/qingxi.svg" alt="" width="36" height="36"><span>青溪算事</span><i lang="en">Computer Fables</i></a>
+  <a href="index.html#atlas">沿河寻人</a><a href="index.html#chapters">章目</a>
+  <a href="index.html#guide">专题</a><a href="index.html#search" class="find">查找</a>
+</nav>
+<div class="page">
+<main class="main" id="main">
+<span id="route1" class="marker"></span>
+<div class="byline"><a href="chapter-11.html">第十一章　操作系统与安全</a><button class="type" hidden aria-pressed="false">大字阅读</button></div>
+<header>
+  <div class="seal">席</div><h1>末席两卖</h1>
+  <p class="subtitle">只有一张空座，两位客人的票都是真的。</p><div class="rule" aria-hidden="true"></div>
+</header>
+<details class="related"><summary>读前补一课</summary><a href="分场同灶.html">分场同灶<small>进程与线程</small></a></details>
+  <section class="story" aria-label="故事">
+    <p>戏园东窗看座图，末排还剩一席。伙计低头蘸墨。西窗也探头看了一眼，末排还剩一席。</p>
+    <p>开锣时，两位客人各执一张真票。班主让出了自己的椅子，站着听完了戏。</p>
+    <p>第二天，他只给两窗留一支笔。东窗看好座，等西窗写完，才接过笔，把方才看好的座号写了上去。</p>
+    <p>那天，班主又站了一场。</p>
+    <p>第三日，小桃拿细绳把笔拴在卷轴上。先拿到整卷座图，才能展开看座、划座。划好再交。至于剪票找零，放下卷轴尽管慢慢做。</p>
+    <p>散戏后，班主扶着椅背半天没动。</p>
+    <p>坐得腿麻了。</p>
+  </section>
+  <section class="ponder"><h2>想一想</h2><p>第二天明明轮流用笔，为什么仍然重卖？</p></section>
+  <details class="unfold">
+    <summary><span>揭开谜底</span><span>收起谜底</span></summary>
+    <section class="reveal">
+      <div class="inner">
+        <div class="reveal-head"><span class="stamp">谜底</span><h2>竞态条件与互斥锁</h2><span class="en">Race Conditions and Mutexes</span></div>
+        <div class="reveal-body">
+          <div class="reveal-intro"><p>看座与占座之间，空位已被别人占用。要让所有售票者遵守同一把互斥锁，把检查与更新一起保护起来。</p></div>
+          <div class="mapping">
+        <div class="row"><div class="k">读到旧座图</div><div class="v">竞态条件</div></div>
+        <div class="row"><div class="k">独占卷轴</div><div class="v">互斥锁</div></div>
+        <div class="row"><div class="k">查座并划去</div><div class="v">临界区</div></div>
+          </div>
+        </div>
+        <details class="deep"><summary>深读 · 术语与原理</summary>
+          <p class="edition">以下讲义沿用初版举例，人物与情节可能不同。</p>
+          <div class="terms">
+<h3>锁要拿多久</h3>
+<p>把号划去之后，就能先交还座图，再去包票、找零。锁拿得太久，另一扇窗只能白等。若两个人各拿一把锁，又都等对方松手，还会生出另一桩麻烦。</p>
+</div>
+        </details>
+      </div>
+    </section>
+  </details>
+<nav class="journey route1" aria-label="沿河选读"><a href="index.html#line1">临江楼 · 小桃　10 / 11</a><a href="搭台成景.html#route1">沿线读《搭台成景》 →</a></nav>
+<aside class="thread"><a href="index.html#line1">临江楼 · 小桃的故事</a><a href="搭台成景.html">再读《搭台成景》 →</a></aside>
+<nav aria-label="翻页" class="turn"><a href="轮班当值.html"><small>上一则</small>轮班当值</a><a href="互锁僵局.html"><small>下一则</small>互锁僵局</a></nav>
+<div class="return"><a href="chapter-11.html">← 返回本章</a><a href="index.html#chapters">全书目录</a></div>
+</main></div><footer class="imprint"><a href="index.html">青溪算事<span>——写给所有人的计算机寓言</span></a><a href="#main">回到页首 ↑</a><a href="https://github.com/duandalei/computer-fables">GitHub ↗</a></footer>
+</body></html>

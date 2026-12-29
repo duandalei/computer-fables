@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>两笔错账 · 青溪算事</title>
+<link rel="icon" href="assets/qingxi.svg" type="image/svg+xml">
+<meta name="description" content="两笔加起来一文不差，照样输了。">
+<meta property="og:site_name" content="青溪算事">
+<meta property="og:title" content="两笔错账 · 青溪算事">
+<meta property="og:description" content="两笔加起来一文不差，照样输了。">
+<meta property="og:image" content="https://duandalei.github.io/computer-fables/assets/qingxi.jpg">
+<link rel="stylesheet" href="assets/book.css">
+<link rel="stylesheet" href="assets/fable.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/river.css">
+<script defer src="assets/river.js"></script>
+</head>
+<body class="fable fable-74">
+<a class="skip" href="#main">跳到正文</a>
+<nav class="mast" aria-label="书架">
+  <a class="brand" href="index.html"><img src="assets/qingxi.svg" alt="" width="36" height="36"><span>青溪算事</span><i lang="en">Computer Fables</i></a>
+  <a href="index.html#atlas">沿河寻人</a><a href="index.html#chapters">章目</a>
+  <a href="index.html#guide">专题</a><a href="index.html#search" class="find">查找</a>
+</nav>
+<div class="page">
+<main class="main" id="main">
+<span id="route5" class="marker"></span>
+<div class="byline"><a href="chapter-4.html">第四章　机器学习</a><button class="type" hidden aria-pressed="false">大字阅读</button></div>
+<header>
+  <div class="seal">差</div><h1>两笔错账</h1>
+  <p class="subtitle">两笔加起来一文不差，照样输了。</p><div class="rule" aria-hidden="true"></div>
+</header>
+  <section class="story" aria-label="故事">
+    <p>阿绫找阿砚比估价。两人约定，输家替赢家洗一星期砚台。</p>
+    <p>第一匹她少估三文，第二匹多估三文。往纸上一合，正好一文不差。</p>
+    <p>阿砚把砚台往怀里一揣：“你叫吃亏那家去找占便宜那家讨钱？”</p>
+    <p>抹掉正负，阿绫差六文。阿砚一笔正好，一笔差五文，赢了一文。他才把砚台递过去，阿绫又想起官布的罚例。差几文，摆个边长几粒的豆阵。</p>
+    <p>她摆两方，各九粒。阿砚摆一方，数到第十九粒，手停了。</p>
+    <p>后来两人一同蹲在井边。一个洗砚，一个在井栏上刻下次比试的规矩。</p>
+  </section>
+  <section class="ponder"><h2>想一想</h2><p>哪一种算法更怕一次错得太远？</p></section>
+  <details class="unfold">
+    <summary><span>揭开谜底</span><span>收起谜底</span></summary>
+    <section class="reveal">
+      <div class="inner">
+        <div class="reveal-head"><span class="stamp">谜底</span><h2>损失函数</h2><span class="en">Loss Function</span></div>
+        <div class="reveal-body">
+          <div class="reveal-intro"><p>平方误差更重罚大偏差。两种算法得到的总分分别是六比五、十八比二十五。损失函数把错误变成代价，选它时要先想清最怕哪种错。</p></div>
+          <div class="mapping">
+        <div class="row"><div class="k">不计正负</div><div class="v">绝对误差</div></div>
+        <div class="row"><div class="k">摆方阵</div><div class="v">平方误差</div></div>
+        <div class="row"><div class="k">几笔取平均</div><div class="v">平均损失</div></div>
+          </div>
+        </div>
+        <section class="experiment" data-experiment="loss" hidden>
+          <h3>换你试试</h3>
+          <p>两笔误差，一人是负三和正三，一人是零和正五。换把尺再算。</p>
+          <div class="controls"></div>
+          <output aria-live="polite"></output>
+        </section>
+        <details class="deep"><summary>深读 · 术语与原理</summary>
+          <p class="edition">以下讲义沿用初版举例，人物与情节可能不同。</p>
+          <div class="terms">
+<h3>为什么要先定尺子</h3>
+<p>若把正负误差直接相加，错得很远也可能相互抵消。平方会让大误差格外显眼。训练时调参数的方向，取决于选定的这把尺。</p>
+</div>
+        </details>
+      </div>
+    </section>
+  </details>
+<nav class="journey route5" aria-label="沿河选读"><a href="index.html#line5">布庄 · 阿绫　3 / 8</a><a href="摸黑下山.html#route5">沿线读《摸黑下山》 →</a></nav>
+<aside class="thread"><a href="index.html#line5">布庄 · 阿绫的故事</a><a href="三道茶帘.html">再读《三道茶帘》 →</a></aside>
+<nav aria-label="翻页" class="turn"><a href="三分田契.html"><small>上一则</small>三分田契</a><a href="摸黑下山.html"><small>下一则</small>摸黑下山</a></nav>
+<div class="return"><a href="chapter-4.html">← 返回本章</a><a href="index.html#chapters">全书目录</a></div>
+</main></div><footer class="imprint"><a href="index.html">青溪算事<span>——写给所有人的计算机寓言</span></a><a href="#main">回到页首 ↑</a><a href="https://github.com/duandalei/computer-fables">GitHub ↗</a></footer>
+</body></html>

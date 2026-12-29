@@ -1,0 +1,55 @@
+/* One 1254px printing plate. Each view stops in the white gutter. */
+.woodcut {
+  display: block;
+  aspect-ratio: var(--w) / var(--h);
+  background: url("woodcuts.jpg") no-repeat;
+  background-size: calc(125400% / var(--w)) auto;
+  background-position: calc(var(--x) * 100% / (1254 - var(--w)))
+                       calc(var(--y) * 100% / (1254 - var(--h)));
+  mix-blend-mode: multiply;
+}
+.print-1, .print-4, .print-7, .print-10 { --x: 19; --w: 408; }
+.print-2, .print-5, .print-8, .print-11 { --x: 434; --w: 385; }
+.print-3, .print-6, .print-9, .print-12 { --x: 823; --w: 410; }
+.print-1, .print-2, .print-3 { --y: 43; --h: 313; }
+.print-4, .print-5, .print-6 { --y: 372; --h: 275; }
+.print-7, .print-8, .print-9 { --y: 662; --h: 271; }
+.print-10, .print-11, .print-12 { --y: 945; --h: 296; }
+header:has(.woodcut) {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 38%;
+  column-gap: 24px;
+  align-items: center;
+}
+header .woodcut { width: 100%; grid-area: 1 / 2 / 5 / 3; }
+header:has(.woodcut) > :not(.woodcut) { grid-column: 1; }
+header:has(.woodcut) > .rule { grid-column: 1 / -1; }
+.page--chapter h1 { font-size: clamp(34px, 5.3vw, 47px); text-wrap: balance; }
+.chapter-card .woodcut { grid-area: art; width: 100%; align-self: center; }
+.chapter-list .chapter-card {
+  grid-template-columns: 16% minmax(0,1fr) auto;
+  grid-template-areas: "art head meta" "art note meta";
+}
+.chapter-list .chapter-card:hover { padding-inline: 0; }
+@media (max-width: 760px) {
+  .chapter-list .chapter-card {
+    grid-template-columns: minmax(0,1fr) 27%;
+    grid-template-areas: "head art" "note note" "meta meta";
+    column-gap: 10px;
+    row-gap: 10px;
+  }
+  .chapter-head { display: grid; }
+  .chapter-title { font-size: clamp(21px,5vw,25px); text-wrap: balance; }
+  .chapter-en { letter-spacing: 0; line-height: 1.4; }
+  header:has(.woodcut) {
+    grid-template-columns: minmax(0,1fr) 30%;
+    column-gap: 10px;
+  }
+  header .woodcut { grid-area: 1 / 2 / 3 / 3; align-self: end; }
+  header:has(.woodcut) > .preface, header:has(.woodcut) > .subtitle { grid-column: 1 / -1; }
+  .page--index h1 { font-size: clamp(29px,9vw,38px); }
+  .page--chapter h1 { font-size: clamp(24px,6.6vw,36px); }
+}
+@media print {
+  .woodcut { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}

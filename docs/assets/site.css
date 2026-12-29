@@ -1,5 +1,8 @@
+@import url("reading.css");
+@import url("woodcuts.css");
+
 .github-link {
-  position: fixed;
+  position: absolute;
   top: 18px;
   right: 18px;
   z-index: 50;

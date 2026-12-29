@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>两册认人 · 青溪算事</title>
+<link rel="icon" href="assets/qingxi.svg" type="image/svg+xml">
+<meta name="description" content="两位王二同时上门，一位讨钱，一位还钱。">
+<meta property="og:site_name" content="青溪算事">
+<meta property="og:title" content="两册认人 · 青溪算事">
+<meta property="og:description" content="两位王二同时上门，一位讨钱，一位还钱。">
+<meta property="og:image" content="https://duandalei.github.io/computer-fables/assets/qingxi.jpg">
+<link rel="stylesheet" href="assets/book.css">
+<link rel="stylesheet" href="assets/fable.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/river.css">
+<script defer src="assets/river.js"></script>
+</head>
+<body class="fable fable-77">
+<a class="skip" href="#main">跳到正文</a>
+<nav class="mast" aria-label="书架">
+  <a class="brand" href="index.html"><img src="assets/qingxi.svg" alt="" width="36" height="36"><span>青溪算事</span><i lang="en">Computer Fables</i></a>
+  <a href="index.html#atlas">沿河寻人</a><a href="index.html#chapters">章目</a>
+  <a href="index.html#guide">专题</a><a href="index.html#search" class="find">查找</a>
+</nav>
+<div class="page">
+<main class="main" id="main">
+<div class="byline"><a href="chapter-6.html">第六章　数据与存储</a><button class="type" hidden aria-pressed="false">大字阅读</button></div>
+<header>
+  <div class="seal">册</div><h1>两册认人</h1>
+  <p class="subtitle">两位王二同时上门，一位讨钱，一位还钱。</p><div class="rule" aria-hidden="true"></div>
+</header>
+  <section class="story" aria-label="故事">
+    <p>免钱的名单刚贴出来，两个王二一同到了县衙。一个说自己明明运的是木头，怎么还收钱。另一个撑船卖梨，平白得了便宜，特来问要不要还。</p>
+    <p>阿福要给他们添上“高”“矮”。婆婆在旁冷笑：“等矮的长高了呢？”</p>
+    <p>周账房借出两本空册。白册一人一号，住址姓名都写在此。青册一趟一行，另给趟号，只抄船户号、日期、货物。</p>
+    <p>一查，十七号运了六趟木，七十一号卖了三船梨。</p>
+    <p>散衙时，卖梨的把两只梨递给周账房。周账房没接，先问：“这笔记谁名下？”</p>
+    <p>两个王二一起笑起来。这一次谁也没抢着答。</p>
+  </section>
+  <section class="ponder"><h2>想一想</h2><p>想看十七号运过什么，非把白册重抄六遍吗？</p></section>
+  <details class="unfold">
+    <summary><span>揭开谜底</span><span>收起谜底</span></summary>
+    <section class="reveal">
+      <div class="inner">
+        <div class="reveal-head"><span class="stamp">谜底</span><h2>关系表、主键与 SQL</h2><span class="en">Relational Tables and SQL</span></div>
+        <div class="reveal-body">
+          <div class="reveal-intro"><p>把船户和运次分别存表，通过编号关联。用 SQL 查询，例如 SELECT 货物 FROM 运次 WHERE 船户号 = 17，就能取出该船户的货物记录。</p></div>
+          <div class="mapping">
+        <div class="row"><div class="k">白册唯一号</div><div class="v">主键</div></div>
+        <div class="row"><div class="k">青册引用船户号</div><div class="v">外键</div></div>
+        <div class="row"><div class="k">按号合看</div><div class="v">连接查询</div></div>
+          </div>
+        </div>
+        <details class="deep"><summary>深读 · 术语与原理</summary>
+          <p class="edition">以下讲义沿用初版举例，人物与情节可能不同。</p>
+          <div class="terms">
+<h3>怎样开口查账</h3>
+<p>SQL 是向数据库说明要查什么的语言。SELECT 货名, 数量 FROM 赊账 WHERE 客号 = 17 表示从赊账表里选出客号为 17 的记录，只看货名和数量。至于翻整本还是走索引，由数据库决定。</p>
+</div>
+        </details>
+      </div>
+    </section>
+  </details>
+<nav aria-label="翻页" class="turn"><a href="案上摊卷.html"><small>上一则</small>案上摊卷</a><a href="索引卡柜.html"><small>下一则</small>索引卡柜</a></nav>
+<div class="return"><a href="chapter-6.html">← 返回本章</a><a href="index.html#chapters">全书目录</a></div>
+</main></div><footer class="imprint"><a href="index.html">青溪算事<span>——写给所有人的计算机寓言</span></a><a href="#main">回到页首 ↑</a><a href="https://github.com/duandalei/computer-fables">GitHub ↗</a></footer>
+</body></html>

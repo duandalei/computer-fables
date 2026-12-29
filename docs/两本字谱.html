@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>两本字谱 · 青溪算事</title>
+<link rel="icon" href="assets/qingxi.svg" type="image/svg+xml">
+<meta name="description" content="桥还断着，印出来的告示却说通了。">
+<meta property="og:site_name" content="青溪算事">
+<meta property="og:title" content="两本字谱 · 青溪算事">
+<meta property="og:description" content="桥还断着，印出来的告示却说通了。">
+<meta property="og:image" content="https://duandalei.github.io/computer-fables/assets/qingxi.jpg">
+<link rel="stylesheet" href="assets/book.css">
+<link rel="stylesheet" href="assets/fable.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/river.css">
+<script defer src="assets/river.js"></script>
+</head>
+<body class="fable fable-72">
+<a class="skip" href="#main">跳到正文</a>
+<nav class="mast" aria-label="书架">
+  <a class="brand" href="index.html"><img src="assets/qingxi.svg" alt="" width="36" height="36"><span>青溪算事</span><i lang="en">Computer Fables</i></a>
+  <a href="index.html#atlas">沿河寻人</a><a href="index.html#chapters">章目</a>
+  <a href="index.html#guide">专题</a><a href="index.html#search" class="find">查找</a>
+</nav>
+<div class="page">
+<main class="main" id="main">
+<span id="route0" class="marker"></span>
+<span id="route4" class="marker"></span>
+<div class="byline"><a href="chapter-1.html">第一章　互联网基础</a><button class="type" hidden aria-pressed="false">大字阅读</button></div>
+<header>
+  <div class="seal">谱</div><h1>两本字谱</h1>
+  <p class="subtitle">桥还断着，印出来的告示却说通了。</p><div class="rule" aria-hidden="true"></div>
+</header>
+  <section class="story" aria-label="故事">
+    <p>“桥已通。”</p>
+    <p>阿砚刚把三个字排上印版，小满一巴掌按住了墨滚。窗外，半截桥墩上还蹲着两只白鹭。</p>
+    <p>为叫小船少带些纸，县里把告示换成一串字号。渡口照谱捡字，三张小签，末一张写着四十七。阿砚翻给她看，四十七，通。</p>
+    <p>小满跑了一趟县衙，回来时腋下夹着另一本谱。两本摊在一起，从四十三往下，谁也不认得谁。县里的四十七，是个“断”。</p>
+    <p>两人商量，刻一部总谱，添字只许另找空号。大号拆成几张小签寄，头一张上刻道缺口，指明这一串该读几张。</p>
+    <p>傍晚，阿砚刷出第一张新告示。那两只白鹭还站在原处，倒像特意留着替他校样的。</p>
+  </section>
+  <section class="ponder"><h2>想一想</h2><p>同一本字谱，为何还要约定小签怎样拼？</p></section>
+  <details class="unfold">
+    <summary><span>揭开谜底</span><span>收起谜底</span></summary>
+    <section class="reveal">
+      <div class="inner">
+        <div class="reveal-head"><span class="stamp">谜底</span><h2>字符编码与 UTF-8</h2><span class="en">Character Encoding</span></div>
+        <div class="reveal-body">
+          <div class="reveal-intro"><p>字符有了统一编号，还得约定编号如何写成字节。Unicode 分配码点，UTF-8 是一种把码点写成字节序列的办法。解码时读错规则，字就会乱。</p></div>
+          <div class="mapping">
+        <div class="row"><div class="k">总谱里的号</div><div class="v">码点</div></div>
+        <div class="row"><div class="k">一串小签</div><div class="v">编码后的字节</div></div>
+        <div class="row"><div class="k">照缺口拼读</div><div class="v">UTF-8 用首字节标示序列长度</div></div>
+          </div>
+        </div>
+        <details class="deep"><summary>深读 · 术语与原理</summary>
+          <p class="edition">以下讲义沿用初版举例，人物与情节可能不同。</p>
+          <div class="terms">
+<h3>一个字占几格</h3>
+<p>在 UTF-8 里，大写 A 占一个字节，“喜”占三个字节。一个码点用一到四个字节表示。眼睛看到的一个符号有时由多个码点组成，数字节和数可见字符是两回事。</p>
+</div>
+        </details>
+      </div>
+    </section>
+  </details>
+<nav class="journey route0" aria-label="沿河选读"><a href="index.html#line0">渡口 · 小满　2 / 8</a><a href="碎成一百片的信.html#route0">沿线读《碎成一百片的信》 →</a></nav>
+<nav class="journey route4" aria-label="沿河选读"><a href="index.html#line4">县衙 · 阿砚　1 / 11</a><a href="三味香方.html#route4">沿线读《三味香方》 →</a></nav>
+<aside class="thread"><a href="index.html#line0">渡口 · 小满的故事</a><a href="按名索址.html">再读《按名索址》 →</a></aside>
+<nav aria-label="翻页" class="turn"><a href="四盏渡灯.html"><small>上一则</small>四盏渡灯</a><a href="碎成一百片的信.html"><small>下一则</small>碎成一百片的信</a></nav>
+<div class="return"><a href="chapter-1.html">← 返回本章</a><a href="index.html#chapters">全书目录</a></div>
+</main></div><footer class="imprint"><a href="index.html">青溪算事<span>——写给所有人的计算机寓言</span></a><a href="#main">回到页首 ↑</a><a href="https://github.com/duandalei/computer-fables">GitHub ↗</a></footer>
+</body></html>

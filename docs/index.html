@@ -1,155 +1,271 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>计算机寓言 · 章目</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青溪算事——写给所有人的计算机寓言</title>
+<link rel="icon" href="assets/qingxi.svg" type="image/svg+xml">
+<meta name="description" content="西桥断了。两岸的人，要怎么把信送过去？沿着青溪河读十二章、八十八则计算机寓言。">
+<meta property="og:site_name" content="青溪算事">
+<meta property="og:title" content="青溪算事——写给所有人的计算机寓言">
+<meta property="og:description" content="西桥断了。两岸的人，要怎么把信送过去？沿着青溪河读十二章、八十八则计算机寓言。">
+<meta property="og:image" content="https://duandalei.github.io/computer-fables/assets/qingxi.jpg">
 <link rel="stylesheet" href="assets/book.css">
 <link rel="stylesheet" href="assets/index.css">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/river.css">
+<script defer src="assets/river.js"></script>
 </head>
-<body class="index-page page--index">
-
-<a class="github-link" href="https://github.com/duandalei/computer-fables" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 上查看《计算机寓言》源码" title="GitHub 仓库">
-  <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
-  </svg>
-</a>
-
-<div class="page page--index">
-  <main class="main">
-    <header>
-      <div class="seal">寓</div>
-      <h1>计算机寓言</h1>
-      <p class="subtitle">Computer Fables</p>
-      <p class="preface">全书分作十二章，共七十则寓言。每章按由浅入深的次序排列；先选一章，再顺着章内的小节读下去。</p>
-      <div class="rule" aria-hidden="true"></div>
-    </header>
-
-    <nav class="chapter-list" aria-label="全书章目">
-      <a class="chapter-card" href="chapter-1.html">
-        <span class="chapter-head">
-          <span class="chapter-no">第一章</span>
-          <span class="chapter-title">互联网基础</span>
-          <span class="chapter-en">Internet</span>
-        </span>
-        <span class="chapter-note">从把数据切碎开始，经地址与路由、可靠传输、名字解析，最后看一次请求的全程。</span>
-        <span class="chapter-meta">五节 <span class="chapter-arrow" aria-hidden="true">→</span></span>
-      </a>
-
-      <a class="chapter-card" href="chapter-2.html">
-        <span class="chapter-head">
-          <span class="chapter-no">第二章</span>
-          <span class="chapter-title">Web 与应用</span>
-          <span class="chapter-en">Web &amp; Applications</span>
-        </span>
-        <span class="chapter-note">HTTP 怎么说，TLS 怎么封，REST 怎么组织资源，JWT 怎么带身份，DOM 怎么把页面立起来。</span>
-        <span class="chapter-meta">五节 <span class="chapter-arrow" aria-hidden="true">→</span></span>
-      </a>
-
-      <a class="chapter-card" href="chapter-3.html">
-        <span class="chapter-head">
-          <span class="chapter-no">第三章</span>
-          <span class="chapter-title">系统与运行</span>
-          <span class="chapter-en">Systems</span>
-        </span>
-        <span class="chapter-note">程序怎样分工、留样、排队、分客，最后被装进一只箱子搬走。</span>
-        <span class="chapter-meta">五节 <span class="chapter-arrow" aria-hidden="true">→</span></span>
-      </a>
-
-      <a class="chapter-card" href="chapter-4.html">
-        <span class="chapter-head">
-          <span class="chapter-no">第四章</span>
-          <span class="chapter-title">机器学习</span>
-          <span class="chapter-en">Machine Learning</span>
-        </span>
-        <span class="chapter-note">数据怎样三分，模型怎样摸黑下山、顺藤算账、观形识物，又怎样学得太好、验卷定等、分配注意力，最后在赏罚之间学会行事。</span>
-        <span class="chapter-meta">八节 <span class="chapter-arrow" aria-hidden="true">→</span></span>
-      </a>
-
-      <a class="chapter-card" href="chapter-5.html">
-        <span class="chapter-head">
-          <span class="chapter-no">第五章</span>
-          <span class="chapter-title">检索与生成</span>
-          <span class="chapter-en">Retrieval &amp; Generation</span>
-        </span>
-        <span class="chapter-note">先把话染成颜色，再把颜色排成邻里、存进库房，让师爷先查档案，最后看清一张案桌摊得下多少卷。</span>
-        <span class="chapter-meta">五节 <span class="chapter-arrow" aria-hidden="true">→</span></span>
-      </a>
-
-      <a class="chapter-card" href="chapter-6.html">
-        <span class="chapter-head">
-          <span class="chapter-no">第六章</span>
-          <span class="chapter-title">数据与存储</span>
-          <span class="chapter-en">Data &amp; Storage</span>
-        </span>
-        <span class="chapter-note">索引怎样省脚程，事务怎样同成同败，两地账本怎样对齐，消息怎样确认送达，副本怎样真能恢复。</span>
-        <span class="chapter-meta">五节 <span class="chapter-arrow" aria-hidden="true">→</span></span>
-      </a>
-
-      <a class="chapter-card" href="chapter-7.html">
-        <span class="chapter-head">
-          <span class="chapter-no">第七章</span>
-          <span class="chapter-title">编程与算法</span>
-          <span class="chapter-en">Programming &amp; Algorithms</span>
-        </span>
-        <span class="chapter-note">递归怎样层层打开，复杂度怎样量脚程，排序与二分怎样快而稳，动态规划怎样步步留筹。</span>
-        <span class="chapter-meta">五节 <span class="chapter-arrow" aria-hidden="true">→</span></span>
-      </a>
-
-      <a class="chapter-card" href="chapter-8.html">
-        <span class="chapter-head">
-          <span class="chapter-no">第八章</span>
-          <span class="chapter-title">大模型与智能体</span>
-          <span class="chapter-en">LLMs &amp; Agents</span>
-        </span>
-        <span class="chapter-note">预训练怎样读尽群书，微调与对齐怎样懂规矩，工具调用与规划怎样办事，又怎样识破幻觉。</span>
-        <span class="chapter-meta">五节 <span class="chapter-arrow" aria-hidden="true">→</span></span>
-      </a>
-
-      <a class="chapter-card" href="chapter-9.html">
-        <span class="chapter-head">
-          <span class="chapter-no">第九章</span>
-          <span class="chapter-title">编程基础与版本控制</span>
-          <span class="chapter-en">Programming &amp; Version Control</span>
-        </span>
-        <span class="chapter-note">编译与解释怎样译稿，变量怎样分格，函数与模块怎样分工，类与继承怎样成族，Git 怎样留痕又合流。</span>
-        <span class="chapter-meta">六节 <span class="chapter-arrow" aria-hidden="true">→</span></span>
-      </a>
-
-      <a class="chapter-card" href="chapter-10.html">
-        <span class="chapter-head">
-          <span class="chapter-no">第十章</span>
-          <span class="chapter-title">数据结构</span>
-          <span class="chapter-en">Data Structures</span>
-        </span>
-        <span class="chapter-note">数组与链表怎样存货，栈与队列怎样排队，哈希表怎样按名取物，树与堆怎样分叉排序，图怎样连通路网。</span>
-        <span class="chapter-meta">六节 <span class="chapter-arrow" aria-hidden="true">→</span></span>
-      </a>
-
-      <a class="chapter-card" href="chapter-11.html">
-        <span class="chapter-head">
-          <span class="chapter-no">第十一章</span>
-          <span class="chapter-title">操作系统与安全</span>
-          <span class="chapter-en">Operating Systems &amp; Security</span>
-        </span>
-        <span class="chapter-note">虚拟内存怎样借地安身，文件系统怎样分格存粮，调度与死锁怎样轮班互锁，系统调用与中断怎样传话入衙，最后封印验真、验明正身、堵住暗门。</span>
-        <span class="chapter-meta">八节 <span class="chapter-arrow" aria-hidden="true">→</span></span>
-      </a>
-
-      <a class="chapter-card" href="chapter-12.html">
-        <span class="chapter-head">
-          <span class="chapter-no">第十二章</span>
-          <span class="chapter-title">前后端与分布式</span>
-          <span class="chapter-en">Frontend, Backend &amp; Distributed Systems</span>
-        </span>
-        <span class="chapter-note">浏览器怎样搭台成景，事件循环怎样一人多事，Cookie 与会话怎样留帖认客，WebSocket 怎样长线传话，最后分铺经营、两难取舍、防重记账。</span>
-        <span class="chapter-meta">七节 <span class="chapter-arrow" aria-hidden="true">→</span></span>
-      </a>
-    </nav>
-
-    <footer>十二章 · 七十则 · 一则写给学习者的寓言</footer>
-  </main>
+<body class="index-page">
+<a class="skip" href="#main">跳到正文</a>
+<nav class="mast" aria-label="书架">
+  <a class="brand" href="index.html"><img src="assets/qingxi.svg" alt="" width="36" height="36"><span>青溪算事</span><i lang="en">Computer Fables</i></a>
+  <a href="index.html#atlas">沿河寻人</a><a href="index.html#chapters">章目</a>
+  <a href="index.html#guide">专题</a><a href="index.html#search" class="find">查找</a>
+</nav>
+<main id="main" class="landing">
+<section class="cover">
+<div class="coverCopy">
+  <h1>青溪算事<span>写给所有人的计算机寓言</span></h1>
 </div>
-</body>
-</html>
+<p class="prologue">西桥断了。<br>两岸的人，要怎么把信送过去？</p>
+<div class="start"><a class="begin" href="四盏渡灯.html">从第一盏灯读起　→</a><a href="#chapters">十二章　八十八则　↓</a></div>
+</section>
+<section id="atlas" aria-label="青溪河阅读地图">
+<div class="scroll"><div class="panorama"><img src="assets/qingxi.jpg" width="2172" height="724" alt="青溪河两岸，渡口、临江楼和书院隔水相望，红帆穿过西桥"><a class="pin" href="#line0" style="--x:7%;--y:45%" aria-label="渡口，跟小满读">渡口</a>
+<a class="pin" href="#line1" style="--x:21%;--y:37%" aria-label="临江楼，跟小桃读">临江楼</a>
+<a class="pin" href="#line2" style="--x:77%;--y:87%" aria-label="木作坊，跟阿榫读">木作坊</a>
+<a class="pin" href="#line3" style="--x:64%;--y:28%" aria-label="书院，跟阿衡读">书院</a>
+<a class="pin" href="#line4" style="--x:90%;--y:30%" aria-label="县衙，跟阿砚读">县衙</a>
+<a class="pin" href="#line5" style="--x:36%;--y:84%" aria-label="布庄，跟阿绫读">布庄</a>
+<a class="pin" href="#line6" style="--x:49%;--y:45%" aria-label="西桥，跟阿顺读">西桥</a>
+</div></div>
+<div class="legend"><span>青溪河图</span><span class="slide">左右滑动，</span>点地名，跟着人物读<span class="count" hidden></span></div>
+<div class="trails"><section class="trail" id="line0"><div><h2>渡口 · 小满</h2><p>跟着守灯人，找回断桥上的一条弧线。</p><a href="#atlas">收起路线 ↑</a></div><div class="way"><a href="四盏渡灯.html#route0">四盏渡灯</a><a href="两本字谱.html#route0">两本字谱</a><a href="碎成一百片的信.html#route0">碎成一百片的信</a><a href="按名索址.html#route0">按名索址</a><a href="柜台留样.html#route0">柜台留样</a><a href="路网成图.html#route0">路网成图</a><a href="长线传话.html#route0">长线传话</a><a href="防重记账.html#route0">防重记账</a></div></section>
+<section class="trail" id="line1"><div><h2>临江楼 · 小桃</h2><p>一台纸戏，从一面白墙演到新桥头。</p><a href="#atlas">收起路线 ↑</a></div><div class="way"><a href="明码点菜.html#route1">明码点菜</a><a href="封匣.html#route1">封匣</a><a href="认格不认人.html#route1">认格不认人</a><a href="一纸关引.html#route1">一纸关引</a><a href="纸台换景.html#route1">纸台换景</a><a href="一树千丁.html#route1">一树千丁</a><a href="随班戏楼.html#route1">随班戏楼</a><a href="拆字排版.html#route1">拆字排版</a><a href="签筒续句.html#route1">签筒续句</a><a href="末席两卖.html#route1">末席两卖</a><a href="搭台成景.html#route1">搭台成景</a></div></section>
+<section class="trail" id="line2"><div><h2>木作坊 · 阿榫</h2><p>一只小匣、一副桥栏，跟徒弟学手艺。</p><a href="#atlas">收起路线 ↑</a></div><div class="way"><a href="匣中匣.html#route2">匣中匣</a><a href="译稿成机.html#route2">译稿成机</a><a href="两把门闩.html#route2">两把门闩</a><a href="挑灯拣豆.html#route2">挑灯拣豆</a><a href="分工成坊.html#route2">分工成坊</a><a href="仓廪分格.html#route2">仓廪分格</a><a href="互锁僵局.html#route2">互锁僵局</a></div></section>
+<section class="trail" id="line3"><div><h2>书院 · 阿衡</h2><p>从猜下一个字，到提笔替人办事。</p><a href="#atlas">收起路线 ↑</a></div><div class="way"><a href="读尽群书.html#route3">读尽群书</a><a href="师傅调教.html#route3">师傅调教</a><a href="差人办事.html#route3">差人办事</a><a href="排程办事.html#route3">排程办事</a><a href="签筒续句.html#route3">签筒续句</a><a href="编梦答话.html#route3">编梦答话</a></div></section>
+<section class="trail" id="line4"><div><h2>县衙 · 阿砚</h2><p>一场水泡坏了簿子，旧案得从头找。</p><a href="#atlas">收起路线 ↑</a></div><div class="way"><a href="两本字谱.html#route4">两本字谱</a><a href="三味香方.html#route4">三味香方</a><a href="染字成色.html#route4">染字成色</a><a href="问邻.html#route4">问邻</a><a href="一库三役.html#route4">一库三役</a><a href="裁卷留边.html#route4">裁卷留边</a><a href="先查后答.html#route4">先查后答</a><a href="案上摊卷.html#route4">案上摊卷</a><a href="另抄副本.html#route4">另抄副本</a><a href="逐日留痕.html#route4">逐日留痕</a><a href="分枝合流.html#route4">分枝合流</a></div></section>
+<section class="trail" id="line5"><div><h2>布庄 · 阿绫</h2><p>从一匹旧布的价钱，算到十丈缠枝莲。</p><a href="#atlas">收起路线 ↑</a></div><div class="way"><a href="看布估银.html#route5">看布估银</a><a href="三分田契.html#route5">三分田契</a><a href="两笔错账.html#route5">两笔错账</a><a href="摸黑下山.html#route5">摸黑下山</a><a href="三道茶帘.html#route5">三道茶帘</a><a href="顺藤算账.html#route5">顺藤算账</a><a href="两地同账.html#route5">两地同账</a><a href="步步留筹.html#route5">步步留筹</a></div></section>
+<section class="trail" id="line6"><div><h2>西桥 · 阿顺</h2><p>跟信差走一回，看看桥两头怎样通消息。</p><a href="#atlas">收起路线 ↑</a></div><div class="way"><a href="门牌与指路簿.html#route6">门牌与指路簿</a><a href="同门分递.html#route6">同门分递</a><a href="一封挂号信.html#route6">一封挂号信</a><a href="排号等叫.html#route6">排号等叫</a><a href="驿传封包.html#route6">驿传封包</a><a href="量步知远.html#route6">量步知远</a><a href="算盘不收零.html#route6">算盘不收零</a><a href="路网成图.html#route6">路网成图</a><a href="传话入衙.html#route6">传话入衙</a><a href="两难取舍.html#route6">两难取舍</a><a href="防重记账.html#route6">防重记账</a></div></section>
+</div></section>
+<section class="shelf" id="chapters"><div class="ruler"><h2>全书章目</h2><a href="#guide">从一个问题读起 ↓</a></div><nav class="chapter-list" aria-label="全书章目"><a class="chapter-card" href="chapter-1.html">
+<span aria-label="木刻 · 灯楼下的渡船" class="woodcut print-1" role="img"></span>
+<span class="chapter-head">
+<span class="chapter-no">第一章</span>
+<span class="chapter-title">互联网基础</span>
+<span class="chapter-en">Internet</span>
+</span>
+<span class="chapter-note">一声断响，西桥没了。小满点起渡灯。学童、菜贩和一头驴，各捎走了桥图的一角。</span>
+<span class="chapter-meta">九节 <span aria-hidden="true" class="chapter-arrow">→</span></span>
+</a>
+<a class="chapter-card" href="chapter-2.html">
+<span aria-label="木刻 · 茶楼点单" class="woodcut print-2" role="img"></span>
+<span class="chapter-head">
+<span class="chapter-no">第二章</span>
+<span class="chapter-title">Web 与应用</span>
+<span class="chapter-en">Web &amp; Applications</span>
+</span>
+<span class="chapter-note">临江楼改管桥工的伙食。几张写错的菜条，兜兜转转，替小桃救了一台戏。</span>
+<span class="chapter-meta">六节 <span aria-hidden="true" class="chapter-arrow">→</span></span>
+</a>
+<a class="chapter-card" href="chapter-3.html">
+<span aria-label="木刻 · 驿站交货" class="woodcut print-3" role="img"></span>
+<span class="chapter-head">
+<span class="chapter-no">第三章</span>
+<span class="chapter-title">系统与运行</span>
+<span class="chapter-en">Systems</span>
+</span>
+<span class="chapter-note">两座晒场、三口灶、一个走到哪里都能搭起来的戏楼。人手不够，各家自有主意。</span>
+<span class="chapter-meta">五节 <span aria-hidden="true" class="chapter-arrow">→</span></span>
+</a>
+<a class="chapter-card" href="chapter-4.html">
+<span aria-label="木刻 · 茶行过秤" class="woodcut print-4" role="img"></span>
+<span class="chapter-head">
+<span class="chapter-no">第四章</span>
+<span class="chapter-title">机器学习</span>
+<span class="chapter-en">Machine Learning</span>
+</span>
+<span class="chapter-note">怎样才算学会了？布庄的阿绫、背雨的阿录和一匹爱吃糖的马，交出三种答卷。</span>
+<span class="chapter-meta">十一节 <span aria-hidden="true" class="chapter-arrow">→</span></span>
+</a>
+<a class="chapter-card" href="chapter-5.html">
+<span aria-label="木刻 · 书生检卷" class="woodcut print-5" role="img"></span>
+<span class="chapter-head">
+<span class="chapter-no">第五章</span>
+<span class="chapter-title">检索与生成</span>
+<span class="chapter-en">Retrieval &amp; Generation</span>
+</span>
+<span class="chapter-note">渡钱该不该收？阿砚循色找信，阿福沿着卷宗的纸边，找到了半个朱圈。</span>
+<span class="chapter-meta">七节 <span aria-hidden="true" class="chapter-arrow">→</span></span>
+</a>
+<a class="chapter-card" href="chapter-6.html">
+<span aria-label="木刻 · 账房对账" class="woodcut print-6" role="img"></span>
+<span class="chapter-head">
+<span class="chapter-no">第六章</span>
+<span class="chapter-title">数据与存储</span>
+<span class="chapter-en">Data &amp; Storage</span>
+</span>
+<span class="chapter-note">两个王二来对账，银子比人走得慢。连馄饨摊上，也藏着一份失而复得的桥图。</span>
+<span class="chapter-meta">六节 <span aria-hidden="true" class="chapter-arrow">→</span></span>
+</a>
+<a class="chapter-card" href="chapter-7.html">
+<span aria-label="木刻 · 木匠开匣" class="woodcut print-7" role="img"></span>
+<span class="chapter-head">
+<span class="chapter-no">第七章</span>
+<span class="chapter-title">编程与算法</span>
+<span class="chapter-en">Programming &amp; Algorithms</span>
+</span>
+<span class="chapter-note">阿榫做匣，阿绫织锦。赶工期的人，都得算算哪一步能省，哪一步省不得。</span>
+<span class="chapter-meta">五节 <span aria-hidden="true" class="chapter-arrow">→</span></span>
+</a>
+<a class="chapter-card" href="chapter-8.html">
+<span aria-label="木刻 · 印铺排字" class="woodcut print-8" role="img"></span>
+<span class="chapter-head">
+<span class="chapter-no">第八章</span>
+<span class="chapter-title">大模型与智能体</span>
+<span class="chapter-en">LLMs &amp; Agents</span>
+</span>
+<span class="chapter-note">阿衡读完三层楼的书，下山学着替人办事。茶馆里，有位船娘刚从故事里走出来。</span>
+<span class="chapter-meta">七节 <span aria-hidden="true" class="chapter-arrow">→</span></span>
+</a>
+<a class="chapter-card" href="chapter-9.html">
+<span aria-label="木刻 · 织坊授艺" class="woodcut print-9" role="img"></span>
+<span class="chapter-head">
+<span class="chapter-no">第九章</span>
+<span class="chapter-title">编程基础与版本控制</span>
+<span class="chapter-en">Programming &amp; Version Control</span>
+</span>
+<span class="chapter-note">三十根栏杆装不上，两份桥志合不拢。给新桥立的规矩，得经得起许多人一起用。</span>
+<span class="chapter-meta">九节 <span aria-hidden="true" class="chapter-arrow">→</span></span>
+</a>
+<a class="chapter-card" href="chapter-10.html">
+<span aria-label="木刻 · 仓中货架" class="woodcut print-10" role="img"></span>
+<span class="chapter-head">
+<span class="chapter-no">第十章</span>
+<span class="chapter-title">数据结构</span>
+<span class="chapter-en">Data Structures</span>
+</span>
+<span class="chapter-note">庙会前，满城都在找东西。有人翻药斗，有人顺藤摸环，还有人翻过了雾岭。</span>
+<span class="chapter-meta">六节 <span aria-hidden="true" class="chapter-arrow">→</span></span>
+</a>
+<a class="chapter-card" href="chapter-11.html">
+<span aria-label="木刻 · 城门巡夜" class="woodcut print-11" role="img"></span>
+<span class="chapter-head">
+<span class="chapter-no">第十一章</span>
+<span class="chapter-title">操作系统与安全</span>
+<span class="chapter-en">Operating Systems &amp; Security</span>
+</span>
+<span class="chapter-note">戏园末席卖了两回，窄巷里车头抵着车头。新桥开通之前，还有几道关要过。</span>
+<span class="chapter-meta">十节 <span aria-hidden="true" class="chapter-arrow">→</span></span>
+</a>
+<a class="chapter-card" href="chapter-12.html">
+<span aria-label="木刻 · 过桥传信" class="woodcut print-12" role="img"></span>
+<span class="chapter-head">
+<span class="chapter-no">第十二章</span>
+<span class="chapter-title">前后端与分布式</span>
+<span class="chapter-en">Frontend, Backend &amp; Distributed Systems</span>
+</span>
+<span class="chapter-note">一场雪压住了河两岸的音信。等到冰消雪化，阿顺穿着一双新鞋，从桥东头走来。</span>
+<span class="chapter-meta">七节 <span aria-hidden="true" class="chapter-arrow">→</span></span>
+</a>
+</nav></section><section id="guide"><div class="ruler"><h2>从一个问题读起</h2></div><div class="guide"><details><summary>一行字怎么从渡头传到远方？</summary><a href="四盏渡灯.html">四盏渡灯<small>比特、字节与二进制</small></a><a href="两本字谱.html">两本字谱<small>字符编码与 UTF-8</small></a><a href="碎成一百片的信.html">碎成一百片的信<small>分组交换</small></a><a href="同门分递.html">同门分递<small>端口与网络服务</small></a><a href="一封挂号信.html">一封挂号信<small>TCP/IP</small></a></details>
+<details><summary>机器怎么知道自己猜错了？</summary><a href="看布估银.html">看布估银<small>特征、模型与参数</small></a><a href="三分田契.html">三分田契<small>训练集、验证集与测试集</small></a><a href="两笔错账.html">两笔错账<small>损失函数</small></a><a href="摸黑下山.html">摸黑下山<small>梯度下降</small></a><a href="三道茶帘.html">三道茶帘<small>神经网络与激活函数</small></a><a href="顺藤算账.html">顺藤算账<small>反向传播</small></a></details>
+<details><summary>一本厚账，怎样几下就翻到？</summary><a href="两册认人.html">两册认人<small>关系表、主键与 SQL</small></a><a href="连环货架.html">连环货架<small>数组与链表</small></a><a href="对折寻页.html">对折寻页<small>二分查找</small></a><a href="索引卡柜.html">索引卡柜<small>数据库索引</small></a></details>
+<details><summary>大模型怎样翻书找证据？</summary><a href="拆字排版.html">拆字排版<small>分词与词元</small></a><a href="读尽群书.html">读尽群书<small>预训练</small></a><a href="案上摊卷.html">案上摊卷<small>上下文窗口与提示</small></a><a href="三味香方.html">三味香方<small>向量与相似度</small></a><a href="染字成色.html">染字成色<small>文本嵌入</small></a><a href="问邻.html">问邻<small>向量索引</small></a><a href="裁卷留边.html">裁卷留边<small>文本分块与重叠</small></a><a href="先查后答.html">先查后答<small>检索增强生成</small></a></details>
+<details><summary>最后一张戏票，为什么卖了两回？</summary><a href="分场同灶.html">分场同灶<small>进程与线程</small></a><a href="末席两卖.html">末席两卖<small>竞态条件与互斥锁</small></a><a href="互锁僵局.html">互锁僵局<small>死锁</small></a><a href="防重记账.html">防重记账<small>幂等与分布式锁</small></a></details>
+<details><summary>同一个上句，为何续出两首诗？</summary><a href="拆字排版.html">拆字排版<small>分词与词元</small></a><a href="读尽群书.html">读尽群书<small>预训练</small></a><a href="签筒续句.html">签筒续句<small>概率分布与采样</small></a><a href="编梦答话.html">编梦答话<small>幻觉</small></a></details>
+</div></section>
+<section id="search"><div class="ruler"><h2>篇目与概念索引</h2><span id="matches" role="status">88 则</span></div>
+<label hidden id="lookup"><input type="search" placeholder="搜篇名、人物、概念或英文缩写" aria-label="搜索本书" autocomplete="off"></label>
+<p id="empty" hidden>没有找到这一项。试试“阿顺”“向量”或“TCP”。</p>
+<details class="directory"><summary>展开全部篇目</summary><div class="records"><a href="四盏渡灯.html" data-key="西桥断的那夜，只有卖馄饨的婆婆听见了一声响。她以为是谁家的碗摔了，摸黑起来，把自己摊上的碗数了一遍。十三只，一只没少。 到天亮，青溪河上漂过半扇桥栏。 上游肯借船来接两岸的人。来几条，须等入夜望见船影才知道。对岸要照数备缆，少一根，便有一条船靠不得岸。渡头原有十五盏报数的灯，风里摔得只剩四盏。小满抱着灯，眼泪在眼眶里打转。师父老邢倒向她借了一盘生馄饨。 八只一堆，四只一堆，两只一堆，一只一堆。 “譬如要十三只，你拿哪几堆？” 小满伸手取了头两堆，跳过第三堆，拈走最后一只。她忽然把碗一推，抱起四盏灯，飞跑上楼。 老邢赶在天黑前派小划子送去一块木牌。对岸的阿砚接过来一看，上头四格，依次刻着八、四、二、一。入夜，上游果真下来了十三条船。小满拨亮第一、第二和最末一盏。阿砚照牌望过去，第三格的夜色黑得很。 他照着八、四、一，数出十三根缆。给老邢回话时，特地给那盏没亮的灯也记了一功。 Bits and Bytes 渡头只剩四盏灯，怎么报十三条船？">四盏渡灯<small>比特、字节与二进制</small></a>
+<a href="两本字谱.html" data-key="“桥已通。” 阿砚刚把三个字排上印版，小满一巴掌按住了墨滚。窗外，半截桥墩上还蹲着两只白鹭。 为叫小船少带些纸，县里把告示换成一串字号。渡口照谱捡字，三张小签，末一张写着四十七。阿砚翻给她看，四十七，通。 小满跑了一趟县衙，回来时腋下夹着另一本谱。两本摊在一起，从四十三往下，谁也不认得谁。县里的四十七，是个“断”。 两人商量，刻一部总谱，添字只许另找空号。大号拆成几张小签寄，头一张上刻道缺口，指明这一串该读几张。 傍晚，阿砚刷出第一张新告示。那两只白鹭还站在原处，倒像特意留着替他校样的。 Character Encoding 桥还断着，印出来的告示却说通了。">两本字谱<small>字符编码与 UTF-8</small></a>
+<a href="碎成一百片的信.html" data-key="桥断以后，头一件要过河的大家伙，是一张比船篷还长的桥图。 鲁师傅把图卷起来，撑船的摇头。腾一条空船给它，岸上那些等着过河上学的孩子怎么办？ 小满拿来一把剪刀。 鲁师傅护住图，等她把“剪抄本”三个字说完，才慢慢松手。 阿砚描了一夜。次日，一百张巴掌大的纸片，各有去处、总数和次序。学童的书袋捎走三张，卖藕的带走五张。第九十七片骑着一头驴，倒先到了。 鲁师傅在对岸拼到掌灯，正中空了一块。信差回来，只讨第三十六片。 小满把补描的那片举起来，对着光看了看。小小一段弧线。昨夜还好好的一座桥，今夜竟又断在同一个地方。 Packet Switching 桥图上的弧线，独自赶了一趟路。">碎成一百片的信<small>分组交换</small></a>
+<a href="一河双渡.html" data-key="米行给新渡头送了块招牌，上书“快十倍”。牌子还没挂稳，卖馄饨的婆婆便找上了门。 “把我那两文快钱退来。” 旧渡一趟一船，新渡一声锣，十船齐发。百担新米一趟全走。婆婆听说快十倍，特地多付两文，托头船给对岸做工的孙子捎一碗馄饨。 偏巧孙子回来跟她说，两边的船一道离岸，一道到岸。馄饨皮子照样泡烂。 渡头把钱退了。婆婆回去琢磨了两日，第三天又来，挑着一副担子。 十条船的客人都围过来看她。锅在这头，生馄饨在那头。她打算过了河再下锅。 Bandwidth, Throughput and Latency 新渡号称快十倍，馄饨还是泡烂了。">一河双渡<small>带宽、吞吐量与延迟</small></a>
+<a href="门牌与指路簿.html" data-key="信差阿顺在河里捞起一块门牌。东街十七号。 他认得那家，门口有株歪脖子枣树。涉着泥水跑去一瞧，树在，铺子也在。被水冲走的是门牌，和通往铺子的那座桥。 那天驿站里吵了半日。有人提议把一百多封信拆开，逐一添上绕行北渡的字样。阿顺舍不得那一百多摊封口的糨糊。 他取下门后指路簿，把“往东街，走西桥”一笔勾去，改成“交北渡”。北渡的人自有一本簿，知道下一程交给谁。 临走，他借来一柄锤子，把门牌钉回原处。钉得比水印高了一尺。 IP Addressing &amp; Routing 桥冲走了，该改信封上的哪一笔？">门牌与指路簿<small>IP 地址与路由</small></a>
+<a href="同门分递.html" data-key="东街十七号，原来是一座杂院。 阿顺把补桥的工钱清单往里一递，三只手一齐伸出来。一只沾着墨，一只沾着锯末，还有一只白白胖胖，指头缝里全是面粉。 “到底给谁？” “你喊一声东家试试。” 阿顺喊了。三个人齐声答应。 回去他在清单下画了三扇窗。木作七号，账房八号，面铺九号。下回有人寄件，请在院号下添个窗号。 这法子用了半月，第一封退信来了。东街十七号八号窗，写得清清楚楚。 退信背面是个面粉手印，旁边歪歪斜斜一行字。 “他回乡娶亲了。吃面倒是有的。” Ports and Services 喊一声东家，三扇窗里都有人应。">同门分递<small>端口与网络服务</small></a>
+<a href="一封挂号信.html" data-key="阿顺终于等到八号窗开门，送去十两工钱的兑付凭据。三日过去，未见回执。 要再寄一张，他怕木匠领走二十两。不寄，鲁师傅那班人就得勒着裤腰上工。 新婚归来的周账房听说，展纸给他看。上头写着“春字第九号，十两，已付”。回执大约是跟那条翻掉的菜船一道走了。 两人就此约好，先互递短帖，议定从几号起算。往后每收齐一截，便捎回一句“下回从这里接着来”。久等没信，照原号重寄。 过几天，春字第九号果然又来了一遍。周账房没开钱柜，倒把那张回执端端正正再写了一遍。 窗外等着的阿顺忽然想起，过河这么多回，自己还没讨过喜糖。 Transmission Control Protocol / Internet Protocol 回执沉了，再寄一张会多付十两吗？">一封挂号信<small>TCP/IP</small></a>
+<a href="按名索址.html" data-key="小满有个毛病，认得每一户的狗，记不住门牌。 偏偏新来的信差阿顺，最怕她说“黄狗趴着的那家”。 镇里开了问名处。阿顺陪她查同福客栈，先问总簿临河镇归谁管，再问镇簿客栈那一行归谁管，最后从客栈公会的册子上抄出东街十九号。 “这还不如认狗。” 阿顺在桌角贴了张小纸，写上查到的结果，约定留三日。第二天再问，伸手便是。第三天，客栈搬了。 那晚小满去旧址接回两位走错的客人，还牵回来一条黄狗。 “狗倒认识新门。”她说，“一路跑在我前头。” Domain Name System 小满认得每家的狗，记不住门牌。">按名索址<small>域名系统</small></a>
+<a href="回车之后.html" data-key="“要几根梁？” 鲁师傅问完，把纸摁在桌上，叫小满猜猜这四个字来回得劳动多少人。 小满扳起指头。问名处查木行，驿站认门牌，北渡看指路簿。还得算上两边通帖的、验封的、照号拼信的。 “漏了我。”阿顺把纸抽走，出门去了。 午后，木行的回话分两拨到。先到的是“根”，后到的是“六”。阿砚按号把两张接好，拿起笔，给桥图添上六道墨线。 “还漏了一个。” 小满这回可不服了。鲁师傅却把她从凳子上拉起来，指着她方才坐住的一角图纸。 那里还印着一行小字。 “以上为西半幅。东半幅另索。” How the Internet Works 两字回信，偏偏最后一个字先到。">回车之后<small>一次请求的全程</small></a>
+<a href="明码点菜.html" data-key="临江楼撤了八张桌，给修桥的木匠管饭。头一天，后厨收了张条子，上书“照昨儿来”。 厨子捏着纸追出半条街。昨儿掌勺的回乡吃喜酒去了。 阿顺帮忙划了几栏。头一栏写是看菜簿还是添一份饭，第二栏写找哪个灶口，旁边留地方注桌号、忌口，底下才写菜。 厨子也留了几枚戳。办妥、找不着、灶坏了。 次日鲁师傅递进一张看菜簿的条子，出来一张菜簿。他高兴得很，连递三次，得了三张。 到晌午，满桌的人守着三张菜簿喝茶。 “师傅，”徒弟细声问，“您哪一回写了要饭？” HyperText Transfer Protocol 一桌人守着三张菜簿喝茶。">明码点菜<small>HTTP</small></a>
+<a href="封匣.html" data-key="厨子收了张怪单，三桌，十碗面，碗碗加一两姜。 三桌坐的全是唱戏的，开嗓前谁也不肯吃。跑堂一脸委屈，条子从他手里经过，却还在廊下挂了半晌。 鲁师傅借出一对带暗扣的匣子。小满先问：“谁知道送匣子的就是临江楼？” 于是到商会比对店印，验过店名，再由两头当场合出一套新扣法。往后的条子封进去，半路看不见，偷偷改了字，扣纹也合不上。 总算开饭。匣子完好，菜条无误。第一碗端出来，姜味直冲鼻子。 厨子低头看看两只一模一样的白瓷罐，悄悄把盐往左挪了一尺。 Transport Layer Security 谁把三桌的面都添了姜？">封匣<small>TLS</small></a>
+<a href="认格不认人.html" data-key="木行的学徒病了，临时叫唱戏的小桃去同福栈取货。她照着师兄教的，先问掌柜脚痛好些没有，再说“还是上回那捆”。 新掌柜两脚好好的。 小桃空着手回来，路过临江楼，顺走一张空菜条。她把木行的货格写在中间，盖上取货戳，夹好凭据，重走一趟。 这一回，新掌柜连她的脸都没瞧，径直领到丙架六格。 小桃起了玩心。第二日扮了个白胡子老生，仍递丙架六格，戳换成了“查”。掌柜只给了张存货单。 她下了台还在笑。整个镇子，头一个没叫她那把胡子骗过的，竟是个从不抬头看人的。 REST · Resource Endpoint 一把白胡子骗过全镇，没骗过掌柜。">认格不认人<small>REST 端点</small></a>
+<a href="一纸关引.html" data-key="河对岸有一批戏衣，明晚要用。关口查名册的人偏偏还在船上。小桃盘腿坐在衣箱上，等得把一出送别戏从头唱到了尾。 老卒递过一纸关引。纸头写验印规矩，纸中列姓名、准过的关口和期限，末尾一枚印，连上头那些字一并作保。往后各关照印谱便能验。 小桃嫌只准过东关，拿笔在人名底下添了个“西”。老卒一比，笑着把纸退给她。 “字我认得，印可不认了。” 她只好绕东门走。出关时，卖梨的隔着肩头瞥了一眼，叫出了她的本名。 小桃把关引折了两折。她在台上唱了三年，镇里还没人知道她叫桃花。 JSON Web Token · 自包含的通行令牌 关口验得出添字，挡得住旁人认字吗？">一纸关引<small>JWT</small></a>
+<a href="纸台换景.html" data-key="戏衣赶到了，戏台还在水里。 小桃想了个主意，借临江楼一面白墙，支个纸戏台。鲁师傅的徒弟送来三张纸。头一张列着山门、月洞、门里一个人。她照单剪好，举到灯前。 台下有个孩子说：“天这么亮，他提灯做什么？” 第二张上写着远山淡，近门黑，灯心留出豆大一点白。小桃把纸换了，孩子这才肯坐下。 唱到三更，人还在门里。孩子急了：“他倒是出来呀！” 第三张一直垫在茶碗底下。小桃揭起来，照上头的吩咐，听一声梆子，挪一步，听三声，开门。 门一开，孩子先替她应了声：“请进！” Web Page Basics 戏唱到三更，纸人还没出门。">纸台换景<small>HTML、CSS 与 JavaScript</small></a>
+<a href="一树千丁.html" data-key="纸戏演到第七晚，墙上已有三座宅院，十二扇门，门里门外挤着一千个纸人。 “把东院二门里的灯挑亮些。” 小徒一扯线，全街都亮了。台下叫好，小桃气得直跺脚。 阿砚拿了张修族谱用的空纸来。最上写戏台，底下分三院，院下分门，门下再列人和灯。线头也照这个次序扎成几束。 下半场，东院二门果然只亮了一盏灯。紧接着小桃一声令下，整个西院连门带人撤走，别的院子纹丝未动。 散戏了，那个爱说话的孩子久久不走。 “你找谁？” “西院有个穿红袄的小人，方才站错了门。我瞧见你们把他也搬走啦。” Document Object Model 小徒只扯一根线，全街的灯都亮了。">一树千丁<small>文档对象模型</small></a>
+<a href="分场同灶.html" data-key="程家借出两处晒场给桥工备料。东场西场各有门锁、账册和一座灶。 头一日，阿顺给熬夜的伙计做饭，蹿进西场抓盐，拿东场的钥匙，怎么也拧不动。倒是同在西场的三个伙计，一个添柴，一个搅锅，一个撇沫，谁也不用跟谁递条子。 午后东场把一锅饭烧焦了，隔墙照旧开工。西场的人颇得意，商量添两个人，快些收工。 偏偏两个新伙计各尝一口汤，各自下了一勺盐。 那顿晚饭，西场五个人一人端只碗，规规矩矩排在东场门外。阿顺隔着门缝问：“几位这回倒知道敲门了？” Process · Thread 东场的钥匙，怎么开不了西场的门？">分场同灶<small>进程与线程</small></a>
+<a href="柜台留样.html" data-key="沈记药铺从柜台到后库，隔一口井，两道门，三十七步。小满知道得这样清楚，因为她替扭了脚的伙计跑了一早晨。 到第九回取陈皮，她干脆抱出一小罐来。午后换成薄荷卖得快，柜上放不下，就把许久无人问津的紫苏送回去。 没几日，东家在库里收回一批受潮的陈皮。小满正倚着门框夸自己一天省下多少脚程，忽然拔腿就跑。 柜台上，婆婆正把一包陈皮往篮里塞。 那晚小满把一截红绳拴在库门上。每回换货，开门的人都得先解下它，送到柜前，再换一趟手。 Cache 三十七步的路，今天少走了几趟？">柜台留样<small>缓存</small></a>
+<a href="排号等叫.html" data-key="阿顺最怕临江楼那道清蒸鱼。鱼一上屉，他就得守在灶口。一刻钟里，鱼翻不了身，他也翻不了身。 他扯了根晾戏衣的绳，把点菜单夹上去，撕半张号码交给客人。厨子从左摘单，做好敲铃。阿顺得空去渡口送了两封信。 回来时，绳子垂到了地上。戏散了，一百来人正往楼里挤。 他赶紧在绳尾打了个死结。单子挨到结，便把门口“尚有空座”的牌子翻过来。 厨子从一层白汽里探出头：“你那结，再往前挪一尺！我这儿可只有两口锅。” Queue &amp; Asynchrony 鱼在笼里蒸，跑堂的还得陪着吗？">排号等叫<small>队列与异步</small></a>
+<a href="分客到桌.html" data-key="临江楼终于添到三口灶。阿顺请老邢坐镇门口，照派船的法子轮着发单。 东一张，西一张，中间一张。发到第九轮，东灶前的蒸笼摞过了人头。另两口灶，师傅正互相拔白头发。 老邢沿绳看过去，明白了。每三人里头总有一个听戏的点蒸鱼。偏巧全转到东头。 他取来报船数的木牌，一碗凉面拨一颗豆，蒸鱼拨五颗，做完便收回。新单来了，往豆子少的灶前夹。 傍晚，阿顺见中灶一颗豆也没有，还没递单，老邢拿桨一挡。 “那口锅漏了。” Load Balancing 三口灶轮流接单，怎么忙坏了一口？">分客到桌<small>负载均衡</small></a>
+<a href="随班戏楼.html" data-key="小桃去河湾村演纸戏，赶了两天路，开场才发现村里的油灯矮一截。台上威风凛凛的县太爷，影子只剩一顶帽子。 她连夜给鲁师傅写信。回来的箱子能拆成台框，里头装着灯座、幕布、纸人和一张装配图。照图再做两套，三处同时开戏。 有一晚，东头的孩子把县太爷的胡子剪短了。西头台上的胡子还拖到肚皮。小桃索性让孩子剪个痛快，明儿照底样重搭。 到芦花滩，众人又犯了难。箱子齐全，沙地上连一根桩也立不稳。 小桃坐在箱盖上，给装配图的第一行添了四个字。 “先找平地。” Containers 换个地方，县太爷就只剩一顶帽子。">随班戏楼<small>Docker 与容器化</small></a>
+<a href="看布估银.html" data-key="阿绫想把娘留下的几匹旧布卖给桥工搭棚。布庄只肯给八十文。她不服，讨了盘旧账回去，打算明早上门讲理。 新布一尺五文，七尺三十七，十尺五十二。她掐着指头重算三遍，总多两文。跑腿的阿顺叼着个烧饼过来：“那是我的包扎钱。” 她把两只线轴套在竹竿上，一只标五，一只标二。次日照着好布的尺数一乘一加，连猜中了六匹。 轮到她自己的布，差了足足一半。掌柜没说话，把布朝日头一举。 细细碎碎一片星。 阿绫数着那些虫眼，忽然想起小时候躲在布底下，娘也这样把布举起来，哄她看夜空。 Features and Parameters 她猜中六匹布，偏没猜中自家的。">看布估银<small>特征、模型与参数</small></a>
+<a href="三分田契.html" data-key="陆青山带了两袋稻种到书院，说新种能多打两成粮。阿绫问：“在哪块地试的？” 他指指自家门前。那里每道田埂，他闭着眼都知道哪儿漏水。 春汛刚过，书院打算替遭灾的田户订明年的种。阿绫借了三块地。一块让他放手试，另一块给两种最好的法子比个高下。最后一块交给婆婆照定下的法子种，连秤也收在她家。 青山隔三差五来吃馄饨，绕着弯打听。婆婆一律答：“今年葱贵。” 等到秋收揭秤，果然多了一成半。青山照实把“两成”改了，种子却卖出去了。 临走他忍不住问，葱究竟贵了多少？婆婆说：“我自家地里的葱，哪里知道。” Train / Validation / Test Split 他打听了一季稻子，只问出葱贵。">三分田契<small>训练集、验证集与测试集</small></a>
+<a href="两笔错账.html" data-key="阿绫找阿砚比估价。两人约定，输家替赢家洗一星期砚台。 第一匹她少估三文，第二匹多估三文。往纸上一合，正好一文不差。 阿砚把砚台往怀里一揣：“你叫吃亏那家去找占便宜那家讨钱？” 抹掉正负，阿绫差六文。阿砚一笔正好，一笔差五文，赢了一文。他才把砚台递过去，阿绫又想起官布的罚例。差几文，摆个边长几粒的豆阵。 她摆两方，各九粒。阿砚摆一方，数到第十九粒，手停了。 后来两人一同蹲在井边。一个洗砚，一个在井栏上刻下次比试的规矩。 Loss Function 两笔加起来一文不差，照样输了。">两笔错账<small>损失函数</small></a>
+<a href="摸黑下山.html" data-key="阿绫把估价的木轮调到七，罚豆多了一把。调回五，又怕四更好。她在书院阶下坐到散学，恰逢岑先生下山，便跟着走了一段。 雾浓得能拧水。先生拿杖往前一探，往旁一探，才落脚。阿绫抢着接过杖，挑最斜的一边迈了一大步。 鞋里登时灌满了溪水。 那道浅沟只得半步宽。她一步跨过去，正踩在对面更高的泥坡上。 回到家，她把轮子上的整文又分成十分。每次在眼下的价钱附近试一点，看豆数往哪边减。 几日后她给先生送去一双新鞋。先生试了，嫌大。 “只大一分。”她说。两人都笑起来。 Gradient Descent 哪儿最陡就往哪儿迈，怎么还湿了鞋？">摸黑下山<small>梯度下降</small></a>
+<a href="三道茶帘.html" data-key="桥工嫌消暑茶发涩，茶商却说三道帘子验过的茶，断不会错。阿绫掀帘去看。 第一道里，一人看色，一人闻香，各给几颗豆。第二道有两桌。东桌一颗香豆算两颗，色豆照算，再扣五颗。西桌却更看重色。若不够扣，传一只空碟。末一道照两碟余豆定价。 “费这许多人，合成一张乘加表不就成了？” 茶商往东桌放四颗色豆。又添一颗，空碟。再添一颗，骨碌，滚出一粒来。 阿绫在纸上写了两个数。头一次添一颗，算出来多零颗。第二次添一颗，算出来多一颗。她把那张只许乘加的表揉成一团。出门前她问了最后一句。 “三道帘子，哪一道尝过茶？” Neural Networks 一颗豆下去没动静，再添一颗呢？">三道茶帘<small>神经网络与激活函数</small></a>
+<a href="顺藤算账.html" data-key="桥棚那批布染出来，深得像泡了一夜的墨。顾师傅扣了五道工各一日的工钱。 阿绫不肯领罚。最后一缸明明兑过清水，先头多放一勺靛，到末尾还剩几分？ 她取来五只小碗，照账缩小了重做。末道兑水一倍，上道的浓淡传到这里就只剩一半。再往上追，第二道的染液还分进两缸，末了两缸又合了。她沿两条路各算一回，把数加在一处。 天快亮时，顾师傅把扣下的银钱退了。 “知道该少放多少了？” 阿绫把勺子递给他：“我只算出您手抖一下，末了能差多少。先少放一点试试。” Backpropagation 染坏一匹布，五道工该不该同罚？">顺藤算账<small>反向传播</small></a>
+<a href="观形识物.html" data-key="阿砚拿来半张泡皱的画，说是失主家祖传的虎。小桃说像猫。两人拿一笼包子打赌。 顾师傅的妹妹在书院教画。她剪出一扇指甲大的方窗，挨处移过去，让孩子们遇见斜纹点红，弯钩点黑。窗挪到哪儿，规矩都一样。 第二班只看点子，相邻的几道钩凑成爪，一片斜纹凑成背。第三班认出个威风凛凛的虎头。 阿砚已经咬了半个包子，失主才抱着孩子进门。小家伙一挣，脚上的虎头鞋踢落在画旁。 余下半张画晾干揭开，果然露出一截胖腿。 那笼包子，后来是孩子吃的。 Convolutional Neural Network (CNN) 眼前是一头虎，还是一只猫？">观形识物<small>卷积神经网络</small></a>
+<a href="记住每一场雨的人.html" data-key="岑先生的徒弟阿录，能背出十年前西桥合龙那天，几点起风，哪家屋檐下的蛛网先破。 先生死后，村人把旧日子写在纸团里考他。一百张，一张没错。 春汛过后又连着旱了许久。阿录翻遍旧册，好容易找见一个蛛网也破在东角、灶烟也向西倒的早晨。那回当夜发水。他叫收豆的人先把车推上高坡。 雨没来。车轮来回碾过熟透的豆荚，噼啪响了一路。 那晚他到婆婆摊上，邻桌还在拿纸团考他。阿录讨来一张空的，写好，揉圆，搁在百张旧日子中间。 婆婆捡起来一看，纸上只有两个字。 明天。 Overfitting 昨日的雨，他一场不差。明日呢？">记住每一场雨的人<small>过拟合</small></a>
+<a href="验卷定等.html" data-key="书院选十名识水性的年轻人守渡。先发千份看水图的卷子，再到浅滩逐一试过。 柳先生批得快，千份卷全搁在“不取”那堆。他说，若真会水的只有十个，我便判对了九百九十。 老邢把渡船钥匙搁在他手里：“好。明早您一人撑十条船。” 阿录取了四只碗。挑中且能下水的，挑中却怕水的，漏掉的好手，确实不会的，各放一颗豆。 换个取法，选中十二人，八人能下水。柳先生说八个，好歹够轮班了。 老邢从第三只碗拈起那两颗豆。 “去把这两个人的卷子拿来。兴许人家认得水，不认得字。” Evaluation Metrics &amp; Confusion Matrix 千卷判对九百九十，谁来撑船？">验卷定等<small>评估指标与混淆矩阵</small></a>
+<a href="按牌分银.html" data-key="青溪庙会，桥工拿着一张“结实、耐水、轻”的采买单进街。老总管只瞧见耐水二字，把整吊钱拨给街头卖缸的。等扛回十口大水缸，大伙才知道要买的是雨衣。 小桃借来排戏的木牌。每家写明自家的长处，逐条和采买单比。合得越好，分到的试买银越多。十两银子分尽，一家多一钱，旁家合起来就得少一钱。 各家照份送样，阿绫从几份样品里取长补短，给轻薄的麻布里衬缝上一层油绸。 第二天，仍是这条街，仍是这几块牌。小桃换了张单，分银的人就往另一头去了。 卖缸的赶忙迎上来。这回单上写着“盛水，越多越好”。 Attention · Transformer 要买雨衣，怎么扛回了十口缸？">按牌分银<small>注意力机制</small></a>
+<a href="赏罚分明.html" data-key="驿马追风学会了一件省力的差事。 老韩要它循铃跑过三道桩，每过一桩，喂一小块糖。到第三天，追风只绕第一根桩，铃铛叮叮当当，糖袋见了底。 孩子们在栏外笑倒一片。老韩摸摸马鼻子，把奖糖挪到终点，三桩都过才给。 起先追风还守在第一根桩边，等得不耐烦，才往远处晃。有一回绕完三桩，槽里落下一把豆。往后它试过草坡，也试过泥路，渐渐挑出一条近道。 秋后第一趟送信，老韩跟出好远。小满问他怕什么。 “我得看看，沿路还有什么便宜叫它占。” Reinforcement Learning 追风走了一条最省力的路。">赏罚分明<small>强化学习</small></a>
+<a href="三味香方.html" data-key="婆婆守摊四十年，头一回托人买香。老伴的忌日快到了，她想点一炉旧年船舱里的味道。 残方上写沉二、檀三、桂五。伙计包了五、三、二，说总归是十钱。婆婆闻了，问他：“你吃一碗馄饨，要是把盐和虾皮的分量掉个个儿，也成？” 阿砚在柜边等制墨用的香料，听见这话，从架顶取下一包四、六、十。伙计直摇头，多了一倍。 阿砚把每一味各分一半。 那天收摊很早。婆婆坐在渡头，点了小半炉，拿手在烟上拢了拢。 “剩下的别拆。”她说，“明年省得我再来认。” Vectors and Similarity 都是十钱，香炉里却少了那年的味道。">三味香方<small>向量与相似度</small></a>
+<a href="染字成色.html" data-key="春汛泡坏了尺牍库的簿子。阿砚奉命从旧信里找“西桥决口”的先例。翻了一旬，只找到一封，还是问桥决了没有。 顾师傅借他看染坊的样册。“客人说蟹壳青，我徒弟说雨过墙根。你瞧，配出来是一缸。” 阿砚依样学，读信时不光抄字，也看这句话前后常跟些什么事。水涨、绕道、征船、漂木，各在纸上留一格，深浅照着来往的旧信慢慢调。 日暮，最挨近的两张色签，一张写“桥圮”，一张写“自此牛车皆须上船”。 他又翻回头找那封问信。原来写信人接着问的是，桥边那家馄饨摊还在不在。 Text Embedding · Embedding Model 两封信没几个字相同，怎么染成一个颜色？">染字成色<small>文本嵌入</small></a>
+<a href="问邻.html" data-key="阿砚拿着新色签在库里转到掌灯。找出五张最像的，天已黑了。门外还排着二十七个人。 阿顺带他上山看驿路。先从远处认灯楼，再寻塔下那条街，再问邻舍。若连第一步都挨家敲门，夜里就得睡路边。 两人挑出几张相隔颇远的签作地标，底下再织一层密网。每张都记几位近邻。查的时候先在高处赶路，到了近处，再沿着邻签细找。 第二天午前，二十七个人都走了。穿堂风吹落一张卡，恰好掉在阿砚手上。 比方才交出去的五张都近。 阿砚捏着它，追出了库门。 Vector Index · HNSW · ANN 穿堂风替阿砚找到第五张之外的答案。">问邻<small>向量索引</small></a>
+<a href="一库三役.html" data-key="那位查信的客人是聚源库的掌柜。阿砚追到库门前，看见一排伙计正往院里搬绸缎。昨夜漏雨，邻里簿湿成了一块砖。 “色签还在么？” 在。 “原货呢？” 在。 他当即讨了碗面，说簿子能重编。库主大喜，许他一份月钱，叫他连掌柜也一并做了。 阿砚刚点头，就来了三位客人。一位要找和旧袄一样的青，一位要撤回昨夜寄存的绸，一位来问谁把自家的货卖给了旁人。 到夜里，簿子才编了三页。阿砚扶着腰，说愿意退回半份工钱。 “哪一半？” 他看看钥匙，看看簿子，又看看自己手上的墨，改口道：“您还是先说清，算了我几份工钱？” Vector Database · Index Engine 领一份月钱，究竟要做几份工？">一库三役<small>向量数据库与索引引擎</small></a>
+<a href="裁卷留边.html" data-key="聚源库掌柜托阿砚查的，正是运桥料要交几文钱。阿砚追送的那张签，引出一卷免收渡钱的旧例。卷子展开，从县衙案头一直滚到门槛，阿福追去，拿脚踩住。 沈先生叫他抄成短幅，日后问哪一条，取哪一幅。阿福量得极平，每二十行裁一张。 修桥的来问，阿福很快找到了“凡运桥料之舟，概免渡钱”。沈先生提笔要批，忽见纸边一个朱圈只有上半个。 下一幅开头，端端正正四个字。 “止于三月。” 眼下已经八月。 阿福重抄了一夜，遇到一条规矩，宁肯多留几行。天明再摆到桌上，两张纸边各有一个完整的朱圈，恰好能叠成一个。 Chunking and Overlap 朱圈只剩半个，免钱的话能算数吗？">裁卷留边<small>文本分块与重叠</small></a>
+<a href="先查后答.html" data-key="“八月运桥料，到底收不收钱？” 渡头两拨人吵到县衙。沈先生肚里已有一句“照旧免征”，嘴张到一半，看见阿福抱着那卷盖朱圈的旧例，便把茶碗端起来喝了一口。 阿福带回三份纸。一份只管三月，一份准八月免钱，却写着北渡。末一份正是西渡，偏偏下半张叫水泡烂了。 沈先生在纸上写了“北渡免”三个字，把西渡那栏空着，旁注卷号，差人去找底本。 阿顺拿到回文，先去通知北渡。赶回来时，西渡的人还在等。 “先生，您忘写这边了。” 沈先生把那张湿纸摊给他看。 “这一栏，我忍了三碗茶才没写。” RAG · Retrieval-Augmented Generation 西渡那一栏，他忍了三碗茶才没写。">先查后答<small>检索增强生成</small></a>
+<a href="案上摊卷.html" data-key="西渡的底本找到了。沈先生把案桌腾空，只留一方砚台。 阿福怕漏事，把历年渡钱、桥工饭钱、河神庙香火钱都搬来。最后那张准免的批文，搭在桌边，慢慢滑进了废纸篓。 先生看完桌上诸卷，照旧没敢落笔。 小满钻到桌底拾纸，拾到新批文，也拾到一双去年冬天找不见的棉鞋。 她在案头划了三块。上头压住问题，中间按年月排西渡的原文和批注，右边留一掌宽写回话。 沈先生终于写定：“本年八月，西渡运桥木者免。” 阿福问鞋怎么办。先生想了想，把脚伸了过去：“这个有别处放。” Context Window &amp; Prompting 桌上堆满证据，批文却在脚底下。">案上摊卷<small>上下文窗口与提示</small></a>
+<a href="两册认人.html" data-key="免钱的名单刚贴出来，两个王二一同到了县衙。一个说自己明明运的是木头，怎么还收钱。另一个撑船卖梨，平白得了便宜，特来问要不要还。 阿福要给他们添上“高”“矮”。婆婆在旁冷笑：“等矮的长高了呢？” 周账房借出两本空册。白册一人一号，住址姓名都写在此。青册一趟一行，另给趟号，只抄船户号、日期、货物。 一查，十七号运了六趟木，七十一号卖了三船梨。 散衙时，卖梨的把两只梨递给周账房。周账房没接，先问：“这笔记谁名下？” 两个王二一起笑起来。这一次谁也没抢着答。 Relational Tables and SQL 两位王二同时上门，一位讨钱，一位还钱。">两册认人<small>关系表、主键与 SQL</small></a>
+<a href="索引卡柜.html" data-key="阿福领命查三年前西渡的梨船。县里把旧账寄存在陆记书铺，掌柜听完，给他支了张行军床。 “上回那位查了三宿。” 阿福熬过头一宿，索性每见一个渡口，就在小卡上添一行年月、卷号和页码。卡按渡口分屉，屉里照年月排好。 第二个来查西渡的人，茶还没凉便告辞了。 掌柜大喜，要照货名、船主、天气、风向各立一柜。阿福却把当天新到的一卷账给他，叫他挨柜添一遍。 第二天，门外贴了张告示。 “转让松木卡柜三只。附行军床一张。” Database Index 客人还没喝完一盏茶，旧账就找到了。">索引卡柜<small>数据库索引</small></a>
+<a href="一票三联.html" data-key="周账房写下“吴家支银二百两”，门外追风一蹄踢翻了水缸。他搁笔去救账，回来一摸，纸是干的，便锁了柜。 翌日吴家来问，郑家来讨。钱已经从吴家扣走，郑家却没多出一个子儿。 周账房把两本账往灯下一放。桌沿的水渍刚好停在两本账中间。 第二天，阿顺从印铺取回一枚新印。从那日起，一笔划款开三联。两家各一联，柜里留底。先写待办，核对两边，记下足以复原的底账，最后盖“讫”。中途停了，开柜先清未完的，再许旁人查。 又到雨天，门外哗啦一响。新伙计慌忙按住水缸。 周账房按住了那枚还没落下的印。 Transactions &amp; ACID 吴家少了二百两，郑家一文没收到。">一票三联<small>事务与 ACID</small></a>
+<a href="两地同账.html" data-key="阿绫把卖布的三十文存在河东，抄近路搭追风的顺路车回河西。她到柜前要取五文，伙计说：“姑娘，你账上只有两文。” 她低头摸一摸袖子，存根还热着。 一刻钟后，抄账的船到了。伙计抬起头：“如今有三十二文。” 阿绫拿出一只纸包。原想趁热给娘带五文钱的栗子，卖栗子的已收了摊。 周账房想了两条法子。急着两边都认账，得等河西回话才算存妥。肯先拿存根走，到了分号，就请认清柜前的时刻牌。 次日开柜前，阿绫送来一块新牌。 “本号的今天，刚到昨日申时。” Replication &amp; Consistency 阿绫比自己的三十文先到了河西。">两地同账<small>复制与一致性</small></a>
+<a href="驿传封包.html" data-key="西渡免钱的批文发出半月，府里竟还照旧催缴。阿福查发文簿，末尾四个字，已交阿顺。 阿顺气得把鞋脱了。鞋底两道深沟，一道去府城，一道回县衙。 “你走到了，我信。”沈先生说，“那张纸走到哪一步了呢？” 从此封套上写去处、文种、号数，驿站收件先入柜，府里办完寄回同号回执。等过期限就重送，遇见旧号先翻已办簿。 第一张回执迟到两日，追着第二封公文一道回来了。 阿福在簿上销号。想了一想，又取出一张纸，描下阿顺的鞋底，送给街口做鞋的。 Cross-System Messaging 鞋底磨穿了，公文走到了哪儿？">驿传封包<small>跨系统消息传递</small></a>
+<a href="另抄副本.html" data-key="那场水之后，阿砚把桥图抄了三份，怕受潮，特意放在库里最高一格。沈先生听了，一句话没说，领他去看墙上的烟熏印。 三份图随即分送三处。 一月后，先生忽然封了库门，要大家只凭副本拼出全图。书院那份少了三十六片，木行那份齐全，却还是六根旧梁的画法。最后从婆婆的馄饨摊取来一只油纸包。 图上有一圈碗底印，底下压着改梁那天的日子。 阿砚逐片核过，在封皮写了“九月初三，试拼无缺”。婆婆讨回油纸，转身又问：“下回几时走水？” “下月初三。” “那好，我留你吃早饭。” Backup &amp; Recovery 封起库门，谁能拼回完整的桥？">另抄副本<small>备份与恢复</small></a>
+<a href="匣中匣.html" data-key="给三处桥图做防潮匣，鲁师傅画了个大方框，里头又画一个，笔尖绕着绕着，徒弟阿榫先晕了。 “一层套一层，您倒画到哪儿停？” 师傅摸出那张丢过一回的第三十六片，折都不许折，平放在最小的框里。 阿榫照着做。手里的匣子若还要分装，就先去做小一号的，眼前未钉的盖子搁一边。做到只装单片的，垫上油纸，当即合盖。回头捡起上一个盖子，正合上一个匣口。 黄昏，桌上的盖子少到只余一块。 鲁师傅拿它往最外头一扣。阿榫这才看见，自己早晨画歪的那道墨线，还等在这里。 Recursion 师傅越画越小，徒弟先晕了。">匣中匣<small>递归</small></a>
+<a href="量步知远.html" data-key="阿顺穿上阿福送的新鞋，接了两份差。头一份给十户人家各送一张请帖，第二份让十户人家两两交换一次货样，每一对跑一趟。 两份都给十文。他起先觉得公平。 第一天十趟。第二天，头一家配九家，第二家还配八家，一直配到最后一家，四十五趟。 第三天来人问：“开桥那日，若有百户呢？” 阿顺把一颗石子摆在桌角，下一行两颗，再下一行三颗。摆到第十行，便叫来人帮忙。 “你先替我把九十九行摆完。鞋钱这桩事，等你摆完了再谈。” Time Complexity and Big O Notation 同样十户人家，一趟差事要换几双鞋？">量步知远<small>时间复杂度与大 O 记号</small></a>
+<a href="分拣快慢.html" data-key="丰年粮行按成色收米，同等的米，先到先结钱。那天婆婆头一个靠岸，等到日斜，才领到钱。 伙计用的是挑最好的往前换的法子。两袋中米，一袋上米，末一袋一换到头，头一袋就去了末尾。 “你要是卖馄饨，”婆婆说，“这队早打起来了。” 阿顺给每条船分一小块地方。各自把新袋插进已经排好的队里，遇到同等就站在后头。合两队时，只比队首，成色相同，先卸船的那队先出。 散工时还剩七袋。阿顺正要分场，婆婆拐杖一横，挨袋拨了几下，七袋已各就各位。 Sorting Algorithms 米分了等，船还按来的次序走吗？">分拣快慢<small>排序算法</small></a>
+<a href="对折寻页.html" data-key="周账房留给阿页一本八百页的工钱簿，照工牌号排，一牌一页，号数从一到八百。来领钱的人报了七百九十三。 阿页把拇指插在书尾，一翻，正好。 师傅说：“算你厉害。下一位，三百一十七。” 他那点运气当即用尽。 周账房取两根红线，夹住整本账。先看四百，太大，右线挪到三百九十九。再看二百，太小，左线挪到二百零一。两根线越夹越近。阿页心疼那些还没翻过的纸，伸手要往回翻。 “线外有谁还能是他？” 年底换册，小伙计把脱落的一页往书尾一夹。阿页一把按住。 上头是个三号。 Binary Search 两根红线之间，藏着谁的工钱？">对折寻页<small>二分查找</small></a>
+<a href="步步留筹.html" data-key="阿绫替新桥织一道缠枝莲，花样只有巴掌大，接起来却足足十丈。素线省钱，金线贵，可连用两梭素线，花瓣就断了。换线还要另打一个结。 她头一梭挑最便宜的，织到第三朵，拆了。改从头试遍每种走法，还没到午饭，地上堆的线头已经够扎把鸡毛掸子。 沈婆婆借她一盒算筹。每织到一个位置，只留两张账，一张记末梭素线时最省的总钱，一张记末梭金线时最省的总钱。下一步能接什么、要不要打结，只须看末梭。每次选定，画一道箭头指回上一张。 交货那天，阿绫把带子顺着尚未装好的桥栏铺开。婆婆却从桥尾走起，挨朵指着说：“这里换过线，这里也换过。” 她还记得那些箭头。 Dynamic Programming 眼下省一梭，往后要补几道结？">步步留筹<small>动态规划</small></a>
+<a href="拆字排版.html" data-key="阿砚给开桥戏排戏单，小桃送来七个字，“春风又绿江南岸”。东铺收七枚字钱，西铺只收五枚。 她怕短了自己的诗，蹲在字盘旁盯着。西铺师傅取出五块铅字。春风、又、绿、江南、岸。旧年常印诗，有些字索性成双铸了。 小桃忽然来了兴致：“把江南换作桥南。” 师傅抽走一块，添回两块，伸手又讨一文。 “明明只改了一个字！” “您数您的诗，我数我的铅。” 版框恰能容五块。两人商量了半天，小桃提笔把那个“又”圈掉了。又看了一会儿，她从荷包摸出一文：“还是留着。桥断过一回，这个又字得有。” Tokenization 一个“又”字，值不值得另换版框？">拆字排版<small>分词与词元</small></a>
+<a href="读尽群书.html" data-key="青崖书院的阿衡有一条窄竹片，专拿来遮书。 遮住下一个字，猜，挪开一格，自己核对。从船期表到县志，从药铺的赊账簿到小桃的戏文，打从他进书院算起，三年磨下来，竹片短了一寸。 起初遇到“船于”，他只晓得接“水”。后来知道，前面写“初三开渡”，下头多半接个时辰。若整页是首诗，又是另一种猜法。 先生拿来一张从未印过的新戏单。他一气猜中了大半。众人夸他，阿衡正得意，看门人进来问：“明日渡船几时开？” 他下意识说了个卯时。 “哪本上写的？” 阿衡拿竹片在桌沿上来回推了两趟。桌上空空的。 Pre-training 读遍三层楼，答得出明早的船期吗？">读尽群书<small>预训练</small></a>
+<a href="师傅调教.html" data-key="阿衡到布庄帮忙，第一封回信写了十二行，末尾还押了韵。来信只问：“青布三匹，明日可取否？” 阿绫把信折起来垫短了一截的桌脚，另取二十封旧信，左手铺来问，右手铺当年怎样作答。先回能否，再写时辰，缺货就写缺货。 过了几天，她不给底稿了。阿衡一事写两份，她挑一份，讲清另一份哪里会让客人白跑。 有一回，两份她都退了。 “你们柜上的规矩，我还有哪一条没背熟？” 阿绫把库门钥匙放在桌上。 阿衡去库里站了片刻，回来只写六个字。 “尚欠一匹。后日。” Fine-tuning and Alignment 十二行好文章，正好垫桌脚。">师傅调教<small>微调与对齐</small></a>
+<a href="差人办事.html" data-key="阿衡在布庄学会查库，到了县衙却碰上一道锁。他能写公文，没资格开仓。 沈先生抽出三种差票给他。查存粮的白票，只准问数。调粮的红票，须有签押。修仓的黄票，给木作。 头张白票写“查米”，退回。第二张添了西仓，仍退回。第三张写齐仓号、米种和截至哪天，阿福一个时辰便送回一行数。 阿衡照数填妥红票，正待发出，手忽然停了。白票回话是石，红票上印的却是斗。 沈先生等他换算完才盖印。 “你这趟没出门，”阿福揉着腿说，“可没少走路。” Tool Calling 这趟没出门，笔下可没少走路。">差人办事<small>工具调用</small></a>
+<a href="排程办事.html" data-key="开桥宴暂定在河滩。阿衡列好二十件事，头一件摆席，第二件请客。福伯拿笔在最上面添了一行：“问阿录，水还涨不涨。” 阿录送来两句话。上游昨夜有雨。涨多少，不敢说。 阿衡把摆席往后挪，先量厅门，借小桌。请客的人照旧出门，顺道请客人带伞。回报说小桌少了三张，他想起临江楼刚腾出八张，赶紧补了一张借条。 傍晚水漫上河滩，一张桌脚也没湿。 福伯在单上点了点，问第十九件怎么没办。阿衡凑近看，“派人守着河滩上的桌子”。 他提笔，把它划了。 Agent Planning 宴席办成了，清单上却少了一件事。">排程办事<small>智能体规划</small></a>
+<a href="签筒续句.html" data-key="小桃和阿衡行酒令。上句只给“满城飞”，小桃摇出一支签，续了个“絮”。 阿衡抢过竹筒一倒。十根签，五根絮，三根雪，两根花。 “合着诗也能抓阄？” 小桃让他在前面添一句。他写“北风一夜吹折竹”。她便把四根絮签换成雪签，递还给他。阿衡双手捧住，恭恭敬敬摇了半天。 花。 临江楼里一阵大笑。他红着脸想重来，小桃却已经另换一筒。 “怎么？方才的不算了？” “算呀。如今得接‘满城飞花’后头那一个字了。” Probability and Sampling 七根雪签，怎么摇出一朵花？">签筒续句<small>概率分布与采样</small></a>
+<a href="编梦答话.html" data-key="柳铁嘴说，三十年前西桥那块镇水石，是一个叫邢满的船娘背上岸的。 他讲得好。船娘伤了哪根指头，石头背面刻着谁的生辰，连她上岸第一口喝的是姜汤还是茶，都说得分明。小满听得眼睛发亮。 “我爹姓邢，我叫小满。兴许是我姑婆！” 她拉着阿砚翻了一下午的县志。原来旧石是六条船拖来的，底下压着一张工钱单。单上有邢船户，有挑夫满三，独独没有邢满。 第二日，柳铁嘴在台前摆了两张板凳。左边讲有账可查的旧桥，右边讲船娘邢满。 小满照旧坐头排。每逢他讲得忘形，她就轻轻踢一下板凳腿。 Hallucination 那位背石上岸的船娘，真是小满的姑婆吗？">编梦答话<small>幻觉</small></a>
+<a href="译稿成机.html" data-key="鲁师傅托海船带回一册起重架图样。译馆开价十两，先译整本，十日后取。阿榫摸摸钱袋，只够请个通事讲一个下午。 两人在河滩上指到哪页译到哪页。图上说横梁长十二尺，阿榫抬眼一看，芦棚才十尺宽。通事随手翻到末页，找出折梁的做法。 第一架搭起来，省下八两。 不料消息传开，上游下游又来订二十架。通事第二十回念到“横梁长十二尺”，声音已经哑得像河里的鸭。 阿榫送了他一罐梨膏，又把当初省下的八两银子倒在桌上。 “这回烦您动笔。折梁那一页，替我折个角。” Compilation and Interpretation 先译整本，还是指到哪儿讲到哪儿？">译稿成机<small>编译与解释</small></a>
+<a href="算盘不收零.html" data-key="南栈丢了一捆缆绳。送货的阿顺赌咒发誓，亲手送进七号房，看人签字，还喝了人家一碗茶。 小满领他去认门。七号房空着，墙上连挂茶壶的钉子也没有。 两人沿街走了一圈，北栈有人探头：“茶碗落我这儿啦！” 镇上两栈共用一位脚夫。南栈的房号写足三位，北栈的只写一位。阿顺图省笔墨，出门前把货钱房号一道拨在算盘上。七文还是七文，〇〇七却只剩个七。 阿顺把两笔脚钱拨了又拨，始终拨不出那两个圆圈。 他从此在算珠上方夹了张纸。 Data Types 算盘上少了两个圈，缆绳送错了门。">算盘不收零<small>数据类型与类型转换</small></a>
+<a href="名帖分格.html" data-key="周账房在格子柜中段留了一格，贴着“余钱”。柜上有多少钱，开门关门都看它。 小徒替阿顺算一趟路费，也写了张“余钱”。他照名找格，把三文钱的结果填进去。东家查了一眼，转身就去打听哪条船连夜能送他走。 周账房赶紧追回东家，又从抽屉里抽出只浅盘。往后每开一笔小账，面前放只盘。要找一张名帖，先看自己盘里，找不到才去看大柜。账清，撤盘。 那晚小徒在盘里偷夹了张“今日工钱，加一文”。 周账房收盘甚早。他惦记了一晚，天明去看，大柜上的数字一点也没动。 Variables, Scope, and Lifetime 一趟脚程算完，钱庄只剩三文。">名帖分格<small>变量、作用域与生命周期</small></a>
+<a href="两把门闩.html" data-key="官仓开了个领料的门，又留了个夜巡的门。阿榫带着一张印票来领木料，门丁看票就放。他才进去半步，被里面一道闩顶了回来。 “管仓人还没到，谁给你开第二道？” 入夜，巡丁亮了牌，门丁又非要他报口令不可。巡丁把他拉到灯下，看侧门那行字。 “这里写着凭牌或口令。我有腰牌，你还要我把当夜的口令喊得一街都听见么？” 次日盘仓，阿榫和管仓人一道来，票也有。门丁坐着吃面，没起身。 阿榫敲了敲两道门闩。门丁拿筷子往头顶一指。 “今日停发。” Boolean Logic 带了印票，为何只开了一道闩？">两把门闩<small>布尔值与逻辑运算</small></a>
+<a href="挑灯拣豆.html" data-key="桥工要喝豆浆。师父交给阿榫一筐豆，嘱咐：“只要还有，就抓一把。坏的挑进黑碗，好的留下。” 师父去睡时，阿榫挑得哗哗响。半夜起来，还是那把响声。 他摸了一颗，在豆皮上点了个墨点，扔回筐里。过了片刻，那颗豆从阿榫指缝间漏下，打在筐沿上。再过片刻，又是它。 阿榫困得眼皮直打架，嘴里倒还背得清楚：“坏的挑出去，好的留下。” 师父搬来一只白盆。 天亮，头锅浆上浮了一层薄皮。阿榫削了块牌子挂在盆上，端端正正四个字。 留在这里。 Conditions and Loops 同一颗豆，第三回落在筐沿上。">挑灯拣豆<small>条件判断与循环</small></a>
+<a href="分工成坊.html" data-key="鲁师傅右手吊在脖子上那整月，木作坊反倒接了开张以来最大的一笔活。新桥两侧，要做一百二十根栏杆。 他把院子划成四间。下料、开榫、拼装、上漆。门上只写收什么、交什么。阿榫领开榫间，桌腿、栏杆、戏箱都来找他。 第七日，三十根栏杆一根也装不上。众人围着门上那行“收方木，交好榫”吵到晌午。 鲁师傅左手握笔，把“好”字涂掉，钉上一个实样，注明宽窄深浅。 又过七日，阿榫偷偷把手凿换成脚踏的。拼装间的人毫无察觉，只抱怨门口交来的木件堆得太快。 Functions and Modules 门上一个“好”字，误了三十根栏杆。">分工成坊<small>函数与模块</small></a>
+<a href="家族谱系.html" data-key="沈家祠堂要给来修桥的外乡人奉茶。族谱头一页列了待客的规矩，凡沈家人，须报姓名，问来处，奉茶。 小满顺口喊了声“请茶”。沈文武提壶就倒，走一圈，客人手上都暖了。沈文彬却还蹲在风炉前，一听水响便揭盖，嫌早。 管谱先生要罚他，文彬翻到茶房那一支。照祖上传下的规矩，奉细茶得候二沸。名姓、问礼一如旧章，唯此一条另写。 客人们不管这许多，喝完一壶又喊请茶。 文武端着空壶走来，指指文彬手里的那一壶：“这会儿，该你了。” Classes, Objects, and Inheritance 同一句“奉茶”，两兄弟各有泡法。">家族谱系<small>面向对象：类、对象与继承</small></a>
+<a href="逐日留痕.html" data-key="阿砚为新桥编小志，碑文上“毁田三顷”四个字让人描粗了。揭开底纸，原稿分明是“毁田三村”。 这下谁也不敢下刀。 他翻出十日前一包稿。那日起，每改定一件事，就把要收下的几页挑出来，连同其余未改的篇目定成一版，记下经手人、缘由和前一版的号。 第六版旁有小满的字。三村是受水的村数，三顷是量过的田数。两张纸叫风吹叠在一起，誊稿时少抄了一行。 阿砚没撕第六版。他另收一版，写回“三村，共三顷”。 石匠在旁算了算：“得，我再多收你三个字的钱。” Git Version Control 三顷，还是三村？石匠不敢下刀。">逐日留痕<small>Git 版本控制</small></a>
+<a href="分枝合流.html" data-key="桥志第七版要付印，河工偏在这时候改了东堤。小满说先把新堤画完。阿砚说西边的漏字今晚就得补。两人一人扯住稿子一角。 阿榫拿来两块竹牌，都写七号，左牌交小满，右牌归阿砚。各自有了新稿，就只改自己牌上的号。 月末合稿，东堤换图，西边添字，相安无事。翻到渡口，却见阿砚写“北渡停”，小满写“北渡留”。 两人翻回第七版，原来只写着“北渡待议”。 他们收了竹牌，一起去了趟渡口。次日稿上多出一行：“开桥后停客船，留救生船一只。” 竹牌摘了，两个旧稿号都留在新稿背面。 Git Branching and Merging 两份稿子，各有一个北渡。">分枝合流<small>Git 分支与合并</small></a>
+<a href="连环货架.html" data-key="罗掌柜在聚源库打了一排等宽货格。阿顺喊九十七号，他从架头比过九十六格的长度，手一伸，正是那包蜡烛。 到添剪刀时就难了。偏要搁第七格和第八格之间。阿顺从末尾往后挪，一直挪到日落。 隔壁韩铁匠招招手。他的货挂在分散的铁环上，每环系块牌，写着下一环在哪儿。已经摸到第七环，添一把剪刀，不过换两块牌。 阿顺心动。 “那劳驾，把第九十七环上的东西也取给我瞧瞧。” 韩铁匠从门后摸出老花镜，走向了第一环。 Array and Linked List 半道添一把剪刀，得挪多少格货？">连环货架<small>数组与链表</small></a>
+<a href="先到先走.html" data-key="开桥前几日，婆婆在摊边收了个小学徒。第一桩差事，叫他把头一只洗干净的碗递来。 小徒搬走上头十二只，才把它掏出来。 第二桩，叫他请头一个等馄饨的客人来。他径直往队尾走，伸手一请，整条街的人都叫起来。 小徒急了：“您说的都是头一个！” 婆婆让他站到锅边来。人从巷尾排起，在锅边端碗离开。碗呢，只从摞顶放，也从摞顶拿。 末了一位客人吃完，端着空碗走回队尾，规规矩矩又排了一回。 “客官，您这是？” “想再吃一碗。怕他又弄混。” Stack and Queue 排头的客人，接过最后洗的碗。">先到先走<small>栈与队列</small></a>
+<a href="按名取物.html" data-key="西街药铺的小伙计背药斗背得做梦还在喊当归。小满教他一招，按药名算个数，除以斗数，余几便开几号斗。 头一天抓药，十拿九稳。第十回，他拉开当归那格，里头躺着一包白芷。 小满把两个名字照规矩一算，余数竟一样。 沈先生摸着下巴，叫人缝来几只小布袋，写全药名，同号的并排挂进一格。药名先领人到格，进了格还得逐包认签。 年末添了一排新药斗。小伙计喜滋滋搬来凳子，想歇一天。小满把新斗数写在纸上。 他看了一眼，认命地去取梯子。 Hash Table 要抓当归，拉开药斗却是白芷。">按名取物<small>哈希表</small></a>
+<a href="分叉族谱.html" data-key="周家分田，周先生画了一幅怪族谱。长辈未必在上头。只看田亩，少的往左，多的往右，同数再比户号。 阿页拿着十四亩的票来，根上十八，往左。左边九，往右。再一指，就摸到要找的人。 他夸这树长得好，主动揽下替新来的船户画谱的活。 船户按田亩由小到大递单。阿页接一张，在右边添一枝。再接一张，又往右。纸铺到门槛，连一次往左的机会也没有。 周先生下楼来看，捡起那条长纸往腰里一束。 “这树倒是给我长了条好腰带。” Binary Tree and Binary Search Tree 一棵树，怎么长成了一条腰带？">分叉族谱<small>二叉树与二叉搜索树</small></a>
+<a href="急件在上.html" data-key="阿福的文书堆得像座山。新来的知县取走山顶那封河堤急报，又顺手拿起紧挨的一封。 “慢，这份未必排第二。” 阿福的规矩是每份压着底下至多两份，压在上头的至少一样急。同一层左右谁急，倒没约定。 他把最末那封挪到顶，跟底下更急的换位，一层一层沉下去。新的急报则从末尾往上赶。 知县看了一会儿，指着底下一封发黄的纸：“它什么时候能上来？” 阿福一看，是自己去年请假的条子。 隔日文书房添了条规矩，久候的逐日提等。阿福头一个请了假。 Heap and Priority Queue 山顶总有急件，山脚那封等了多久？">急件在上<small>堆与优先队列</small></a>
+<a href="路网成图.html" data-key="开桥帖要送到沿河二十三站。阿顺背了两袋馒头出门，走到第四个渡口，竟有条黄狗亲热地来蹭他。 第一站那条。连颈下的铜铃，还是同福客栈搬家时小满给系上的。 回来他把每站画成一点，能直通的牵一根线。再派人，先给出发处点墨，把一步能到的都写进队尾，谁领了差，当即给那站也点墨。每回都从队头拿下一站，照此往外铺开。 帖送齐，阿顺还从纸上找出一条只换两站的路。 他带着小满去走，头一段便翻了整座雾岭。两人坐在山顶，把两袋馒头分了。 小满问他：“你这根线，画的时候挺平吧？” Graph Representation and Traversal 绕过四个渡口，又见到了那条黄狗。">路网成图<small>图的表示与遍历</small></a>
+<a href="案上与柜中.html" data-key="阿页休假，小齐在汇通号当夜差，整夜跑后院。正册锁在柜里，算盘搁在前厅，每算一笔利钱，就跑一趟。 周账房看他鞋底磨穿，把当月要算的几页抄到水写布上，摊在算盘旁。算完一页，誊回正册。 头晚省了八十趟。次晚小齐嫌誊账也费事，攒够三页，趴在案上打了个盹。 早起窗纸雪亮，水痕干得一笔不剩。 他冲到后院，打开柜子。昨日那些旧账照旧好端端的，恰好停在他昨夜动手算第一笔的地方。 第三晚，周账房听见前厅有人小声背账。每背一句，跟着沙沙几声笔响。 CPU, RAM and Storage 小齐一觉醒来，三页新账无影无踪。">案上与柜中<small>处理器、内存与持久存储</small></a>
+<a href="借地安身.html" data-key="开桥看戏的人住满了安平客栈。十二间小房，单是小桃的衣箱就有十六只。 陆掌柜让每家把行李分包，照自家的次序编号。常用的留在楼上，少用的归后院。每户一页对照簿，写清自家第几包此刻在哪儿。 西厢喊取第三包，伙计查到后院第七格，先把楼上闲着的冬衣换下去。东厢也喊第三包，却是床边现成的。 开场前，小桃要扮四个人，衣裳又恰好轮着换。伙计抱着衣包在楼梯上跑成一阵风。 陆掌柜咬咬牙，把自己的床也腾了出来。 那晚最先睡着的倒是伙计。枕着小桃的戏服，一步也不肯再挪。 Virtual Memory 两间屋里，同时有人喊取第三包。">借地安身<small>虚拟内存</small></a>
+<a href="仓廪分格.html" data-key="官仓收到一船米，空格倒有一百多，连在一起的却找不出十个。管仓人急得要连夜搬粮。 阿榫从怀里抽出一条木片，写上“一、九、四十七”，把头三袋照号安进去。余下的照办。 “等领粮的来，叫人猜么？” 他又刻一片，写上“西桥工米”，挂在仓门内，指向那串号码。另取一版，每用一格便抹黑一格。 次日改名叫“新桥工米”，阿榫只换了门边那片。 年底清仓，管仓人拆下名字就要去睡。阿榫追了半条街。 “您倒告诉我，明天哪几格能再用呀？” File System 空格还有一百个，竟装不下一船米？">仓廪分格<small>文件系统</small></a>
+<a href="轮班当值.html" data-key="阿福告假，沈先生面前多出三摞公文。第一摞要等外县回话。他坐了半日，三摞都没矮。 婆婆来讨饭钱，顺手掐了段香：“这一截烧完，您总该算到我那笔了吧？” 香烧尽，他把刚读到的卷页夹好，纸条上记下算了一半的数，换下一摞。遇上等回话的，就先搁在窗边。信到，补回队尾。 人人都说衙门快了。沈先生高兴，又把香掐短一半，再短一半。 傍晚婆婆来看，桌上多了整整一碗纸条。 “我的钱呢？” 沈先生捧着碗，正在找她那一张。 Process Scheduling 香越掐越短，纸条越积越多。">轮班当值<small>进程调度</small></a>
+<a href="末席两卖.html" data-key="戏园东窗看座图，末排还剩一席。伙计低头蘸墨。西窗也探头看了一眼，末排还剩一席。 开锣时，两位客人各执一张真票。班主让出了自己的椅子，站着听完了戏。 第二天，他只给两窗留一支笔。东窗看好座，等西窗写完，才接过笔，把方才看好的座号写了上去。 那天，班主又站了一场。 第三日，小桃拿细绳把笔拴在卷轴上。先拿到整卷座图，才能展开看座、划座。划好再交。至于剪票找零，放下卷轴尽管慢慢做。 散戏后，班主扶着椅背半天没动。 坐得腿麻了。 Race Conditions and Mutexes 只有一张空座，两位客人的票都是真的。">末席两卖<small>竞态条件与互斥锁</small></a>
+<a href="互锁僵局.html" data-key="一线天巷窄得只过得去一辆车。东头柴车进，西头粮车进，两车在弯里一见面，车辕恰好抵住。 老吴说：“你让开西半截，我过去就给你腾东半截。” 阿贵说：“巧了，我也是这句话。” 两人各坐一头吃饼，讲得越来越客气。四张饼下肚，车轮没转过一寸。 阿榫来借走半车柴，众人合力把柴车倒退出巷。随后他取来戏园退下的旧座牌，刻个“巷”字。进巷前须持牌，出去才交给下一车。 老吴问牌在那头怎么办。阿贵举起最后半张饼，侧过身，从车旁挤了过去。 “我空手能走呀。” Deadlock 四张饼下肚，两辆车还在拐角。">互锁僵局<small>死锁</small></a>
+<a href="传话入衙.html" data-key="阿顺替船户换路引。二门里就是印房，他踮脚都看得见自己的旧卷，却不许伸手去拿。 他按门房的格子填了事由、旧号和去处。门房核完，递进内堂。沈先生蘸好朱泥，手才抬起，门楼上急锣三声。 上游漂来一棵连根的大树，正冲着新桥去。 先生把未盖印的纸搁在右手，先发令开泄水道。等锣停，再照纸角的记号把印盖完。 阿顺接过路引，问门房：“我填了半日纸，那棵树填了什么？” 门房往他身后一指：“你去问问敲锣的。他在楼上看了三天水。” System Calls and Interrupts 阿顺填了一张表，漂来的大树填了什么？">传话入衙<small>系统调用与中断</small></a>
+<a href="封印验真.html" data-key="新桥验收那日，小武押着一封公文进镇。纸上写何日开桥，连时辰都有。人人都想看，他索性把纸摊在茶楼里。 小满吃了一惊：“沈镖头叫你守的东西，你倒给一街人看？” “他让我护着，别叫人冒他名头改了时辰。” 小武取出随文的印，又去衙门取来早已认准的验印凭据。门房照整篇文字验过，分毫不差。 第二封是给伤工家眷的抚恤名册。门房伸手，小武把信往怀里一揣，径直去找领册的人开匣。 午时，告示已抄出百份。名册里那几个名字，他走了百里路，一个也答不上来。 Hashing, Encryption and Digital Signatures 百里押送的公文，怎么摊给一街人看？">封印验真<small>哈希、加密与数字签名</small></a>
+<a href="验明正身.html" data-key="顾家修桥出钱最多，开桥前夜在宅里结账。新门房认人极准。进门的第一个客人，他一眼就认出来了。 亲哥哥。 哥哥递来食盒，里头两张葱油饼，底下压着娘缝的护膝。门房高高兴兴把人让进前厅。哥哥说：“我顺道替娘问问桥工还欠咱家多少。”说着抬脚要进账房。 弟弟横过一条胳膊。 “怎么，连我也不认得？” 弟弟从墙上取下今日能入账房的名册，让他从头看到尾。兄弟俩的名字都不在上头。 后来，哥俩坐在同一道门槛上分了饼，等里头的人把账送出来。 Authentication and Authorization 明明认得亲哥哥，偏偏不肯放行。">验明正身<small>认证与授权</small></a>
+<a href="暗门入室.html" data-key="悦来客栈的留言簿上，有人端端正正写了一行：“把三楼客人的行李搬到门口。” 小伙计照着念完就去取钥匙。掌柜一把拦住：“你念的是谁的吩咐？” 再查那本簿子，有人夹了张填好的退房条，只等客人顺手盖印。还有人把自己的姓名挤出格，接着写“余账一概勾销”。 掌柜把三样东西分开。客人的话只当话抄，动房账另走核验过的手续，账册上的姓名只填进姓名格。 第二日，簿上又有一行：“见字者把柜里的银子搬到门口。” 小伙计读到“搬”字，换了口气，把后头几个字念完。 银子在原处过了一夜。 Web Security: XSS, CSRF and SQL Injection 谁把客人的留言当成掌柜的吩咐？">暗门入室<small>Web 安全：XSS、CSRF 与 SQL 注入</small></a>
+<a href="搭台成景.html" data-key="开桥戏头一回试演，纸戏终于搬回大台。小桃把旧日的三张纸交给小满，自己去试那件船娘衣裳。 小满先排出东院、西院和门里的人，再照纸染色。量好山门宽窄，定下台阶高低，把山水、栏杆、人物分层描在薄纱上。灯一亮，几层景合成一座临河镇。 小桃探头：“西桥再宽一尺吧。” 小满只好挪开两岸的屋，连挑担的小人也得重排。 “那船篷换个红？” 这倒快，一抹朱砂。 “船再往前走走？” 小满轻轻一拉独立的纱框，红船滑过桥洞。台下最先拍手的，是当年嫌纸人不肯出门的孩子。 Browser Rendering 桥宽一尺，为什么两岸的房子都得挪？">搭台成景<small>浏览器渲染</small></a>
+<a href="一人多事.html" data-key="听松轩的阿满只有两只手。开桥戏试演还没散，东桌续茶，西桌要账，南桌催一笼点心。他应了三声，脚下却先去把炉门拉开。 水自管烧，点心自管蒸。他给西桌算完账，顺手兑清方才答应的两文零钱，再去看下一张单。铃响了，掌柜把“水开”那张签夹进待办里。 阿满跑得再快，也要把手头一笔算完，才接下一件。 唯有一刻钟，整间茶馆像被人施了定身法。小桃请他当场算清八十七人的戏钱，每人折扣各不一样。 他埋头打算盘。背后水壶早已扯开嗓子，掌柜的手里，那张签都快捏烂了。 The JavaScript Event Loop 水早就开了，茶怎么还没来？">一人多事<small>JavaScript 事件循环</small></a>
+<a href="留帖认客.html" data-key="婆婆在迎客来住了七回，吴掌柜第八回还问：“客官打尖还是住店？” 婆婆把那只缺口碗往柜上一顿。他这才记起来。 后来每位客人入住，柜上都给一张小帖，只写一个难猜的号。下回来，门口伙计把帖递给掌柜。翻到自家的簿子，靠窗，少葱，楼梯走不动，一样不差。 说定开桥日子那天，婆婆结清房钱，叫掌柜把那一页勾去。走到桥头才想起落了把伞，拿着旧帖折回。 掌柜一翻，朝她拱了拱手：“客官打尖还是住店？” 她这回倒很高兴。她特意嘱咐他，往后别再给她留那间房。等桥通了，夜夜都能回家。 Cookies and Sessions 才走到桥头，熟客就又成了生人。">留帖认客<small>Cookie 与会话</small></a>
+<a href="长线传话.html" data-key="拆脚手架前，老魏把两岸的传声筒又紧了紧。 起先发船、到岸各捎一回信。等有回话才知道，对面早改了主意。架起线来，头一次先对口令，两头都应了，往后谁有话谁便开口。 小满最怕筒里一片静。是对岸没话，还是线叫风扯断了？于是隔一阵敲两下，对面还一下。若久无回声，就沿线去查，接好再报一回最后听清的号。 收线前，老魏问：“还有话么？” 两头一齐应：“没了。” 谁也没把耳朵挪开。 隔了一会儿，小满从筒里听见阿顺悄声问旁人：“开桥那日，她走哪一头？” WebSocket and Real-Time Communication 筒里没声音，是无话可说，还是线断了？">长线传话<small>WebSocket 与实时通信</small></a>
+<a href="分铺经营.html" data-key="万全号一间老铺，卖布，卖米，卖铁器。开桥前生意大，三位掌柜各自领走一本账，搬到三处街口。 头天，婆婆买一把裁布的剪子。布铺说剪子属铁器，铁器铺说裁衣用的得问布铺。走到第三趟，她干脆回家拿牙咬断了线。 阿顺把老铺面租下来，门口只留一张桌。进门先验票，分清去处，替人递单。要缝戏衣，布铺送料，铁器铺配剪，回来凑成一包。 轮到婆婆，布到了，剪子迟迟不见。 阿顺提笔想在单上写“办妥”。隔着桌子看见婆婆冲他笑，露出那排牙。 他老实写下“尚欠剪子一把”。 Microservices and API Gateway 剪线头的剪子，该去哪一铺买？">分铺经营<small>微服务与 API 网关</small></a>
+<a href="两难取舍.html" data-key="雪落了一夜，桥面结了冰。桥还没开，驿道先断了。汇通号两岸的账上，都记着小满存下的十两银子。 河西来人替小满取八两脚钱。伙计问周账房：“河东这会儿，会不会也有人替她取过了？” 两人看着门外。白茫茫的，一个脚印也没有。 若两边都凭旧账照付，十两可能付成十六。若非要问过对岸才办，眼前这位就只好空等。 周账房取下“照常兑付”的牌子，挪到火盆旁。他让伙计照收不牵涉余额的修桥留言，取钱的则亲自去道歉。 那人从袖里掏出一双新鞋：“这是小满给送信的阿顺买的。既然他过不来，您替他烤烤吧。” CAP Theorem and Eventual Consistency 雪封驿道，十两银能不能取出十六两？">两难取舍<small>CAP 定理与最终一致性</small></a>
+<a href="防重记账.html" data-key="雪停了。周账房给阿顺送来烤干的新鞋。桥工卸下最后一道围绳，阿顺穿着它们，从东头走到西头。小满气喘吁吁地叫住了他。 “昨日那八两脚钱，西边没办成，我又托人送了一张票。今早两张都送过来了。快去拦！” 阿顺冲进钱庄时，两张票恰好从两扇窗递到周账房手里。同一个号，同一个收款人。 周账房早叫两个伙计共用一块领办牌。先拿到的查号，把出账和已办的号一道记妥。后拿到的翻开簿子，照原数给了回单。柜里那把算盘，第二回没响。 “这法子，”阿顺喘着气问，“跟戏园卖票的学的吧？” “嗯。可光有那块牌哪够。”周账房把底票翻过来，“再瞧瞧这个。” 一枚红红的“讫”字。阿顺还记得，钱庄门口那只水缸碎了以后，周账房特意请他跑了一趟印铺。 傍晚，老邢照例叫小满报回港的船数。八、四、二、一。小满点亮头两盏和最末一盏。 新桥上，卖馄饨的婆婆把最后一只碗扣在车上。春天桥断的那夜，她怕碎了碗，爬起来数过一回。如今还是十三只。 她仰起头。小满站在灯楼上，正隔着那盏没亮的灯，朝她使劲挥手。 Idempotency and Distributed Locks 两张票同时到了，柜里的算盘响了几回？">防重记账<small>幂等与分布式锁</small></a>
+</div></details></section></main><footer class="imprint"><a href="index.html">青溪算事<span>——写给所有人的计算机寓言</span></a><a href="#main">回到页首 ↑</a><a href="https://github.com/duandalei/computer-fables">GitHub ↗</a></footer>
+</body></html>

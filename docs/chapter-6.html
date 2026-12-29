@@ -1,85 +1,84 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>数据与存储 —— 第六章 · 计算机寓言</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数据与存储 · 青溪算事</title>
+<link rel="icon" href="assets/qingxi.svg" type="image/svg+xml">
+<meta name="description" content="两个王二来对账，银子比人走得慢。连馄饨摊上，也藏着一份失而复得的桥图。">
+<meta property="og:site_name" content="青溪算事">
+<meta property="og:title" content="数据与存储 · 青溪算事">
+<meta property="og:description" content="两个王二来对账，银子比人走得慢。连馄饨摊上，也藏着一份失而复得的桥图。">
+<meta property="og:image" content="https://duandalei.github.io/computer-fables/assets/qingxi.jpg">
 <link rel="stylesheet" href="assets/book.css">
 <link rel="stylesheet" href="assets/index.css">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/river.css">
+<script defer src="assets/river.js"></script>
 </head>
-<body class="page--chapter chapter-page--6">
-
-<a class="github-link" href="https://github.com/duandalei/computer-fables" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 上查看《计算机寓言》源码" title="GitHub 仓库">
-  <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
-  </svg>
-</a>
-
-<div class="page page--chapter">
-  <main class="main">
-    <header>
-      <div class="seal">六</div>
-      <h1>数据与存储</h1>
-      <p class="subtitle">第六章 · Data &amp; Storage</p>
-      <div class="rule" aria-hidden="true"></div>
-    </header>
-
-    <p class="chapter-intro">先给卡柜编好索引，再看一票三联怎样同成同败、两地账本怎样对齐、驿传封包怎样确认送达，最后抄下副本、演练恢复。</p>
-
-    <div class="toc-head" aria-hidden="true">
-      <span></span>
-      <span>寓言</span>
-      <span>概念</span>
-    </div>
-
-    <nav class="toc" aria-label="数据与存储">
-      <a class="entry entry--26" href="索引卡柜.html">
-        <span class="text">
-          <span class="title">索引卡柜</span>
-          <span class="sub">—— 一个关于“书就在楼上、却找了半天”的故事</span>
-        </span>
-        <span class="concept">数据库索引</span>
-      </a>
-
-      <a class="entry entry--27" href="一票三联.html">
-        <span class="text">
-          <span class="title">一票三联</span>
-          <span class="sub">—— 一个关于“一笔钱划了一半、算不算数”的故事</span>
-        </span>
-        <span class="concept">事务与 ACID</span>
-      </a>
-
-      <a class="entry entry--28" href="两地同账.html">
-        <span class="text">
-          <span class="title">两地同账</span>
-          <span class="sub">—— 一个关于“两本账都说自己是对的”的故事</span>
-        </span>
-        <span class="concept">复制与一致性</span>
-      </a>
-
-      <a class="entry entry--29" href="驿传封包.html">
-        <span class="text">
-          <span class="title">驿传封包</span>
-          <span class="sub">—— 一个关于“信送到了、回执却没回来”的故事</span>
-        </span>
-        <span class="concept">跨系统消息传递</span>
-      </a>
-
-      <a class="entry entry--30" href="另抄副本.html">
-        <span class="text">
-          <span class="title">另抄副本</span>
-          <span class="sub">—— 一个关于“抄了副本、却没人敢说能用”的故事</span>
-        </span>
-        <span class="concept">备份与恢复</span>
-      </a>
-    </nav>
-
-    <footer>
-      <span>第六章 · 共五节</span>
-      <a class="back" href="index.html">← 返回目录</a>
-    </footer>
-  </main>
+<body class="chapter-page--6 page--chapter">
+<a class="skip" href="#main">跳到正文</a>
+<nav class="mast" aria-label="书架">
+  <a class="brand" href="index.html"><img src="assets/qingxi.svg" alt="" width="36" height="36"><span>青溪算事</span><i lang="en">Computer Fables</i></a>
+  <a href="index.html#atlas">沿河寻人</a><a href="index.html#chapters">章目</a>
+  <a href="index.html#guide">专题</a><a href="index.html#search" class="find">查找</a>
+</nav>
+<div class="page page--chapter"><main class="main" id="main"><header>
+<span aria-label="木刻 · 账房对账" class="woodcut print-6" role="img"></span>
+<div class="seal">六</div>
+<h1>数据与存储</h1>
+<p class="subtitle">第六章 · Data &amp; Storage</p>
+<div aria-hidden="true" class="rule"></div>
+</header>
+<p class="chapter-intro">两个王二来对账，银子比人走得慢。连馄饨摊上，也藏着一份失而复得的桥图。</p>
+<div aria-hidden="true" class="toc-head">
+<span></span>
+<span>寓言</span>
+<span>概念</span>
 </div>
-</body>
-</html>
+<nav aria-label="数据与存储" class="toc">
+<a class="entry entry--77" href="两册认人.html">
+<span class="text">
+<span class="title">两册认人</span>
+<span class="sub">两位王二同时上门，一位讨钱，一位还钱。</span>
+</span>
+<span class="concept">关系表、主键与 SQL</span>
+</a>
+<a class="entry entry--26" href="索引卡柜.html">
+<span class="text">
+<span class="title">索引卡柜</span>
+<span class="sub">客人还没喝完一盏茶，旧账就找到了。</span>
+</span>
+<span class="concept">数据库索引</span>
+</a>
+<a class="entry entry--27" href="一票三联.html">
+<span class="text">
+<span class="title">一票三联</span>
+<span class="sub">吴家少了二百两，郑家一文没收到。</span>
+</span>
+<span class="concept">事务与 ACID</span>
+</a>
+<a class="entry entry--28" href="两地同账.html">
+<span class="text">
+<span class="title">两地同账</span>
+<span class="sub">阿绫比自己的三十文先到了河西。</span>
+</span>
+<span class="concept">复制与一致性</span>
+</a>
+<a class="entry entry--29" href="驿传封包.html">
+<span class="text">
+<span class="title">驿传封包</span>
+<span class="sub">鞋底磨穿了，公文走到了哪儿？</span>
+</span>
+<span class="concept">跨系统消息传递</span>
+</a>
+<a class="entry entry--30" href="另抄副本.html">
+<span class="text">
+<span class="title">另抄副本</span>
+<span class="sub">封起库门，谁能拼回完整的桥？</span>
+</span>
+<span class="concept">备份与恢复</span>
+</a>
+</nav>
+</main></div><footer class="imprint"><a href="index.html">青溪算事<span>——写给所有人的计算机寓言</span></a><a href="#main">回到页首 ↑</a><a href="https://github.com/duandalei/computer-fables">GitHub ↗</a></footer>
+</body></html>
